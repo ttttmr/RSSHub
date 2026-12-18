@@ -252,20 +252,20 @@
     "_name": "禁漫天堂",
     ".": [
       {
-        "title": "文庫",
-        "docs": "https://docs.rsshub.app/routes/anime",
-        "source": [
-          "/"
-        ],
-        "target": "/18comic/blogs/:category?"
-      },
-      {
         "title": "专辑",
         "docs": "https://docs.rsshub.app/routes/anime",
         "source": [
           "/"
         ],
         "target": "/18comic/album/:id"
+      },
+      {
+        "title": "文庫",
+        "docs": "https://docs.rsshub.app/routes/anime",
+        "source": [
+          "/"
+        ],
+        "target": "/18comic/blogs/:category?"
       },
       {
         "title": "成人 A 漫",
@@ -285,6 +285,123 @@
       }
     ]
   },
+  "199it.com": {
+    "_name": "199it",
+    "www": [
+      {
+        "title": "资讯",
+        "docs": "https://docs.rsshub.app/routes/new-media",
+        "source": [
+          "/:category"
+        ],
+        "target": "/199itparams=>{const category=params.category;return`/199it${category?`/${category}`:\"\"}`}"
+      },
+      {
+        "title": "最新",
+        "docs": "https://docs.rsshub.app/routes/new-media",
+        "source": [
+          "/newly"
+        ],
+        "target": "/199it/newly"
+      },
+      {
+        "title": "报告",
+        "docs": "https://docs.rsshub.app/routes/new-media",
+        "source": [
+          "/archives/category/report"
+        ],
+        "target": "/199it/archives/category/report"
+      },
+      {
+        "title": "新兴产业",
+        "docs": "https://docs.rsshub.app/routes/new-media",
+        "source": [
+          "/archives/category/emerging"
+        ],
+        "target": "/199it/archives/category/emerging"
+      },
+      {
+        "title": "金融科技",
+        "docs": "https://docs.rsshub.app/routes/new-media",
+        "source": [
+          "/archives/category/fintech"
+        ],
+        "target": "/199it/archives/category/fintech"
+      },
+      {
+        "title": "共享经济",
+        "docs": "https://docs.rsshub.app/routes/new-media",
+        "source": [
+          "/archives/category/sharingeconomy"
+        ],
+        "target": "/199it/archives/category/sharingeconomy"
+      },
+      {
+        "title": "移动互联网",
+        "docs": "https://docs.rsshub.app/routes/new-media",
+        "source": [
+          "/archives/category/mobile-internet"
+        ],
+        "target": "/199it/archives/category/mobile-internet"
+      },
+      {
+        "title": "电子商务",
+        "docs": "https://docs.rsshub.app/routes/new-media",
+        "source": [
+          "/archives/category/electronic-commerce"
+        ],
+        "target": "/199it/archives/category/electronic-commerce"
+      },
+      {
+        "title": "社交网络",
+        "docs": "https://docs.rsshub.app/routes/new-media",
+        "source": [
+          "/archives/category/social-network"
+        ],
+        "target": "/199it/archives/category/social-network"
+      },
+      {
+        "title": "网络广告",
+        "docs": "https://docs.rsshub.app/routes/new-media",
+        "source": [
+          "/archives/category/advertising"
+        ],
+        "target": "/199it/archives/category/advertising"
+      },
+      {
+        "title": "投资&amp;经济，互联网金融",
+        "docs": "https://docs.rsshub.app/routes/new-media",
+        "source": [
+          "/archives/category/economic-data"
+        ],
+        "target": "/199it/archives/category/economic-data"
+      },
+      {
+        "title": "服务",
+        "docs": "https://docs.rsshub.app/routes/new-media",
+        "source": [
+          "/archives/category/service"
+        ],
+        "target": "/199it/archives/category/service"
+      },
+      {
+        "title": "网络服务行业",
+        "docs": "https://docs.rsshub.app/routes/new-media",
+        "source": [
+          "/archives/category/dataindustry"
+        ],
+        "target": "/199it/archives/category/dataindustry"
+      },
+      {
+        "title": "用户研究",
+        "docs": "https://docs.rsshub.app/routes/new-media",
+        "source": [
+          "/archives/category/internet-users"
+        ],
+        "target": "/199it/archives/category/internet-users"
+      }
+    ]
+  },
   "1lou.me": {
     "_name": "BT 之家 1LOU 站",
     ".": [
@@ -300,25 +417,17 @@
   },
   "1point3acres.com": {
     "_name": "一亩三分地",
+    "blog": [
+      {
+        "title": "博客",
+        "docs": "https://docs.rsshub.app/routes/bbs",
+        "source": [
+          "/:category"
+        ],
+        "target": "/1point3acres/blog/:category?"
+      }
+    ],
     "instant": [
-      {
-        "title": "用户回帖",
-        "docs": "https://docs.rsshub.app/routes/bbs",
-        "source": [
-          "/profile/:id",
-          "/"
-        ],
-        "target": "/1point3acres/user/:id/posts"
-      },
-      {
-        "title": "用户主题帖",
-        "docs": "https://docs.rsshub.app/routes/bbs",
-        "source": [
-          "/profile/:id",
-          "/"
-        ],
-        "target": "/1point3acres/user/:id/threads"
-      },
       {
         "title": "标签",
         "docs": "https://docs.rsshub.app/routes/bbs",
@@ -336,6 +445,24 @@
           "/"
         ],
         "target": "/1point3acres/section/:id?/:type?/:order?"
+      },
+      {
+        "title": "用户回帖",
+        "docs": "https://docs.rsshub.app/routes/bbs",
+        "source": [
+          "/profile/:id",
+          "/"
+        ],
+        "target": "/1point3acres/user/:id/posts"
+      },
+      {
+        "title": "用户主题帖",
+        "docs": "https://docs.rsshub.app/routes/bbs",
+        "source": [
+          "/profile/:id",
+          "/"
+        ],
+        "target": "/1point3acres/user/:id/threads"
       }
     ],
     "offer": [
@@ -346,16 +473,6 @@
           "/"
         ],
         "target": "/1point3acres/offer"
-      }
-    ],
-    "blog": [
-      {
-        "title": "博客",
-        "docs": "https://docs.rsshub.app/routes/bbs",
-        "source": [
-          "/:category"
-        ],
-        "target": "/1point3acres/blog/:category?"
       }
     ]
   },
@@ -1891,14 +2008,6 @@
     "_name": "4KUP",
     ".": [
       {
-        "title": "Popular",
-        "docs": "https://docs.rsshub.app/routes/picture",
-        "source": [
-          "/:period"
-        ],
-        "target": "/4kup/popular/:period"
-      },
-      {
         "title": "Category",
         "docs": "https://docs.rsshub.app/routes/picture",
         "source": [
@@ -1913,6 +2022,14 @@
           "/"
         ],
         "target": "/4kup/"
+      },
+      {
+        "title": "Popular",
+        "docs": "https://docs.rsshub.app/routes/picture",
+        "source": [
+          "/:period"
+        ],
+        "target": "/4kup/popular/:period"
       },
       {
         "title": "Tag",
@@ -3003,20 +3120,20 @@
     "_name": "A 姐分享",
     ".": [
       {
-        "title": "存档列表 - NSFW",
-        "docs": "https://docs.rsshub.app/routes/other",
-        "source": [
-          "/"
-        ],
-        "target": "/abskoop/nsfw"
-      },
-      {
         "title": "存档列表",
         "docs": "https://docs.rsshub.app/routes/other",
         "source": [
           "/"
         ],
         "target": "/abskoop/"
+      },
+      {
+        "title": "存档列表 - NSFW",
+        "docs": "https://docs.rsshub.app/routes/other",
+        "source": [
+          "/"
+        ],
+        "target": "/abskoop/nsfw"
       }
     ]
   },
@@ -5409,6 +5526,22 @@
     "_name": "AP News",
     ".": [
       {
+        "title": "News (from mobile client API)",
+        "docs": "https://docs.rsshub.app/routes/traditional-media",
+        "source": [
+          "/"
+        ],
+        "target": "/apnews/mobile/:path{.+}?"
+      },
+      {
+        "title": "News",
+        "docs": "https://docs.rsshub.app/routes/traditional-media",
+        "source": [
+          "/:rss"
+        ],
+        "target": "/apnews/rss/:rss"
+      },
+      {
         "title": "Sitemap",
         "docs": "https://docs.rsshub.app/routes/traditional-media",
         "source": [
@@ -5431,22 +5564,6 @@
           "/hub/:topic"
         ],
         "target": "/apnews/topics/:topic"
-      },
-      {
-        "title": "News (from mobile client API)",
-        "docs": "https://docs.rsshub.app/routes/traditional-media",
-        "source": [
-          "/"
-        ],
-        "target": "/apnews/mobile/:path{.+}?"
-      },
-      {
-        "title": "News",
-        "docs": "https://docs.rsshub.app/routes/traditional-media",
-        "source": [
-          "/:rss"
-        ],
-        "target": "/apnews/rss/:rss"
       }
     ]
   },
@@ -6327,14 +6444,6 @@
     "_name": "Bandcamp",
     ".": [
       {
-        "title": "Weekly",
-        "docs": "https://docs.rsshub.app/routes/multimedia",
-        "source": [
-          "/"
-        ],
-        "target": "/bandcamp/weekly"
-      },
-      {
         "title": "Upcoming Live Streams",
         "docs": "https://docs.rsshub.app/routes/multimedia",
         "source": [
@@ -6349,6 +6458,14 @@
           "/tag/:tag"
         ],
         "target": "/bandcamp/tag/:tag"
+      },
+      {
+        "title": "Weekly",
+        "docs": "https://docs.rsshub.app/routes/multimedia",
+        "source": [
+          "/"
+        ],
+        "target": "/bandcamp/weekly"
       }
     ]
   },
@@ -6403,22 +6520,6 @@
         "target": "/bangumi.tv/calendar/today"
       },
       {
-        "title": "Bangumi 用户收藏列表",
-        "docs": "https://docs.rsshub.app/routes/anime",
-        "source": [
-          "/anime/list/:id"
-        ],
-        "target": "/bangumi.tv/bangumi.tv/user/collections/:id/all/all"
-      },
-      {
-        "title": "Bangumi 用户收藏列表",
-        "docs": "https://docs.rsshub.app/routes/anime",
-        "source": [
-          "/anime/list/:id/wish"
-        ],
-        "target": "/bangumi.tv/bangumi.tv/user/collections/:id/2/1"
-      },
-      {
         "title": "小组话题的新回复",
         "docs": "https://docs.rsshub.app/routes/anime",
         "source": [
@@ -6451,6 +6552,14 @@
         "target": "/bangumi.tv/person/:id"
       },
       {
+        "title": "条目的通用路由格式",
+        "docs": "https://docs.rsshub.app/routes/anime",
+        "source": [
+          "/subject/:id"
+        ],
+        "target": "/bangumi.tv/tv/subject/:id"
+      },
+      {
         "title": "用户日志",
         "docs": "https://docs.rsshub.app/routes/anime",
         "source": [
@@ -6458,19 +6567,6 @@
         ],
         "target": "/bangumi.tv/user/blog/:id"
       },
-      {
-        "title": "条目的通用路由格式",
-        "docs": "https://docs.rsshub.app/routes/anime",
-        "source": [
-          "/subject/:id"
-        ],
-        "target": "/bangumi.tv/tv/subject/:id"
-      }
-    ]
-  },
-  "bangumi.tv": {
-    "_name": "Bangumi 番组计划",
-    ".": [
       {
         "title": "Bangumi 用户收藏列表",
         "docs": "https://docs.rsshub.app/routes/anime",
@@ -6486,7 +6582,12 @@
           "/anime/list/:id/wish"
         ],
         "target": "/bangumi.tv/bangumi.tv/user/collections/:id/2/1"
-      },
+      }
+    ]
+  },
+  "bangumi.tv": {
+    "_name": "Bangumi 番组计划",
+    ".": [
       {
         "title": "用户日志",
         "docs": "https://docs.rsshub.app/routes/anime",
@@ -6494,6 +6595,22 @@
           "/user/:id"
         ],
         "target": "/bangumi.tv/user/blog/:id"
+      },
+      {
+        "title": "Bangumi 用户收藏列表",
+        "docs": "https://docs.rsshub.app/routes/anime",
+        "source": [
+          "/anime/list/:id"
+        ],
+        "target": "/bangumi.tv/bangumi.tv/user/collections/:id/all/all"
+      },
+      {
+        "title": "Bangumi 用户收藏列表",
+        "docs": "https://docs.rsshub.app/routes/anime",
+        "source": [
+          "/anime/list/:id/wish"
+        ],
+        "target": "/bangumi.tv/bangumi.tv/user/collections/:id/2/1"
       }
     ]
   },
@@ -7277,26 +7394,6 @@
   },
   "bilibili.com": {
     "_name": "哔哩哔哩 bilibili",
-    "show": [
-      {
-        "title": "会员购票务",
-        "docs": "https://docs.rsshub.app/routes/social-media",
-        "source": [
-          "/platform"
-        ],
-        "target": "/bilibili/platform/:area?/:p_type?/:uid?"
-      }
-    ],
-    "manga": [
-      {
-        "title": "漫画更新",
-        "docs": "https://docs.rsshub.app/routes/social-media",
-        "source": [
-          "/detail/:comicid"
-        ],
-        "target": "/bilibili/manga/update/:comicid"
-      }
-    ],
     "space": [
       {
         "title": "UP 主图文",
@@ -7410,6 +7507,26 @@
         "target": "/bilibili/live/room/:roomID"
       }
     ],
+    "manga": [
+      {
+        "title": "漫画更新",
+        "docs": "https://docs.rsshub.app/routes/social-media",
+        "source": [
+          "/detail/:comicid"
+        ],
+        "target": "/bilibili/manga/update/:comicid"
+      }
+    ],
+    "show": [
+      {
+        "title": "会员购票务",
+        "docs": "https://docs.rsshub.app/routes/social-media",
+        "source": [
+          "/platform"
+        ],
+        "target": "/bilibili/platform/:area?/:p_type?/:uid?"
+      }
+    ],
     "game": [
       {
         "title": "最新公告",
@@ -7512,16 +7629,6 @@
   },
   "bit.edu.cn": {
     "_name": "北京理工大学",
-    "rszhaopin": [
-      {
-        "title": "人才招聘",
-        "docs": "https://docs.rsshub.app/routes/university",
-        "source": [
-          "/"
-        ],
-        "target": "/bit/rszhaopin"
-      }
-    ],
     "cs": [
       {
         "title": "计院通知",
@@ -7542,6 +7649,16 @@
           "/"
         ],
         "target": "/bit/jwc"
+      }
+    ],
+    "rszhaopin": [
+      {
+        "title": "人才招聘",
+        "docs": "https://docs.rsshub.app/routes/university",
+        "source": [
+          "/"
+        ],
+        "target": "/bit/rszhaopin"
       }
     ],
     "grd": [
@@ -8473,6 +8590,24 @@
   },
   "caixin.com": {
     "_name": "财新博客",
+    ".": [
+      {
+        "title": "首页新闻",
+        "docs": "https://docs.rsshub.app/routes/traditional-media",
+        "source": [
+          "/"
+        ],
+        "target": "/caixin/article"
+      },
+      {
+        "title": "最新文章",
+        "docs": "https://docs.rsshub.app/routes/traditional-media",
+        "source": [
+          "/"
+        ],
+        "target": "/caixin/latest"
+      }
+    ],
     "k": [
       {
         "title": "财新数据通",
@@ -8493,24 +8628,6 @@
           "/*"
         ],
         "target": "/caixin/weekly"
-      }
-    ],
-    ".": [
-      {
-        "title": "首页新闻",
-        "docs": "https://docs.rsshub.app/routes/traditional-media",
-        "source": [
-          "/"
-        ],
-        "target": "/caixin/article"
-      },
-      {
-        "title": "最新文章",
-        "docs": "https://docs.rsshub.app/routes/traditional-media",
-        "source": [
-          "/"
-        ],
-        "target": "/caixin/latest"
       }
     ]
   },
@@ -10194,6 +10311,24 @@
   },
   "cctv.com": {
     "_name": "央视新闻",
+    "news": [
+      {
+        "title": "专题",
+        "docs": "https://docs.rsshub.app/routes/traditional-media",
+        "source": [
+          "/:category"
+        ],
+        "target": "/cctv/:category"
+      },
+      {
+        "title": "栏目",
+        "docs": "https://docs.rsshub.app/routes/traditional-media",
+        "source": [
+          "/:category"
+        ],
+        "target": "/cctv/:category"
+      }
+    ],
     "photo": [
       {
         "title": "央视网图片《镜象》",
@@ -10203,24 +10338,6 @@
           "/"
         ],
         "target": "/cctv/photo/jx"
-      }
-    ],
-    "news": [
-      {
-        "title": "栏目",
-        "docs": "https://docs.rsshub.app/routes/traditional-media",
-        "source": [
-          "/:category"
-        ],
-        "target": "/cctv/:category"
-      },
-      {
-        "title": "专题",
-        "docs": "https://docs.rsshub.app/routes/traditional-media",
-        "source": [
-          "/:category"
-        ],
-        "target": "/cctv/:category"
       }
     ],
     "tv": [
@@ -10440,20 +10557,20 @@
     "_name": "差评",
     ".": [
       {
-        "title": "快讯",
-        "docs": "https://docs.rsshub.app/routes/new-media",
-        "source": [
-          "/newsflash"
-        ],
-        "target": "/chaping/newsflash"
-      },
-      {
         "title": "图片墙",
         "docs": "https://docs.rsshub.app/routes/new-media",
         "source": [
           "/"
         ],
         "target": "/chaping/banner"
+      },
+      {
+        "title": "快讯",
+        "docs": "https://docs.rsshub.app/routes/new-media",
+        "source": [
+          "/newsflash"
+        ],
+        "target": "/chaping/newsflash"
       }
     ]
   },
@@ -11683,6 +11800,14 @@
     "_name": "Civitai",
     ".": [
       {
+        "title": "Model discussions",
+        "docs": "https://docs.rsshub.app/routes/program-update",
+        "source": [
+          "/models/:modelId"
+        ],
+        "target": "/civitai/discussions/:modelId"
+      },
+      {
         "title": "Latest models",
         "docs": "https://docs.rsshub.app/routes/program-update",
         "source": [
@@ -11698,14 +11823,6 @@
           "/user/:username/articles"
         ],
         "target": "/civitai/user/:username/articles"
-      },
-      {
-        "title": "Model discussions",
-        "docs": "https://docs.rsshub.app/routes/program-update",
-        "source": [
-          "/models/:modelId"
-        ],
-        "target": "/civitai/discussions/:modelId"
       }
     ]
   },
@@ -11768,6 +11885,20 @@
       }
     ]
   },
+  "cline.bot": {
+    "_name": "cline",
+    ".": [
+      {
+        "title": "Blog",
+        "docs": "https://docs.rsshub.app/routes/blog",
+        "source": [
+          "/blog/archive",
+          "/blog"
+        ],
+        "target": "/cline/blog"
+      }
+    ]
+  },
   "cloudflarestatus.com": {
     "_name": "Cloudflare Status",
     "www": [
@@ -11785,6 +11916,14 @@
     "_name": "财联社",
     ".": [
       {
+        "title": "热门文章排行榜",
+        "docs": "https://docs.rsshub.app/routes/finance",
+        "source": [
+          "/"
+        ],
+        "target": "/cls/hot"
+      },
+      {
         "title": "电报",
         "docs": "https://docs.rsshub.app/routes/finance",
         "source": [
@@ -11792,14 +11931,6 @@
           "/"
         ],
         "target": "/cls/telegraph"
-      },
-      {
-        "title": "热门文章排行榜",
-        "docs": "https://docs.rsshub.app/routes/finance",
-        "source": [
-          "/"
-        ],
-        "target": "/cls/hot"
       }
     ],
     "www": [
@@ -11943,15 +12074,6 @@
     "_name": "中国国家应急广播",
     ".": [
       {
-        "title": "Unknown",
-        "docs": "https://docs.rsshub.app/routes/forecast",
-        "source": [
-          "/yjxx",
-          "/"
-        ],
-        "target": "/cneb/yjxx"
-      },
-      {
         "title": "应急新闻",
         "docs": "https://docs.rsshub.app/routes/forecast",
         "source": [
@@ -11959,6 +12081,15 @@
           "/"
         ],
         "target": "/cneb/yjxw/:category?"
+      },
+      {
+        "title": "Unknown",
+        "docs": "https://docs.rsshub.app/routes/forecast",
+        "source": [
+          "/yjxx",
+          "/"
+        ],
+        "target": "/cneb/yjxx"
       }
     ]
   },
@@ -12493,6 +12624,20 @@
           "/recent-actions"
         ],
         "target": "/codeforces/recent-actions"
+      }
+    ]
+  },
+  "cognition.ai": {
+    "_name": "cognition",
+    ".": [
+      {
+        "title": "Blog",
+        "docs": "https://docs.rsshub.app/routes/programming",
+        "source": [
+          "/blog/1",
+          "/blog/:category/1"
+        ],
+        "target": "/cognition/blog/:category?"
       }
     ]
   },
@@ -13656,6 +13801,80 @@
       }
     ]
   },
+  "daum.net": {
+    "_name": "daum",
+    "potplayer": [
+      {
+        "title": "Potplayer Update History",
+        "docs": "https://docs.rsshub.app/routes/program-update",
+        "source": [
+          "/"
+        ],
+        "target": "/daum(_,url)=>{const urlObj=new URL(url);const lang=urlObj.searchParams.get(\"lang\")??void 0;return`/daum/potplayer${lang?`/${lang}`:\"\"}`}"
+      }
+    ]
+  },
+  "daumcdn.net": {
+    "_name": "daum",
+    "t1": [
+      {
+        "title": "한국어",
+        "docs": "https://docs.rsshub.app/routes/program-update",
+        "source": [
+          "/potplayer/PotPlayer/v4/Update2/Update.html"
+        ],
+        "target": "/daum/potplayer"
+      },
+      {
+        "title": "中文(简体)",
+        "docs": "https://docs.rsshub.app/routes/program-update",
+        "source": [
+          "/potplayer/PotPlayer/v4/Update2/UpdateChs.html"
+        ],
+        "target": "/daum/potplayer/Chs"
+      },
+      {
+        "title": "中文(繁体)",
+        "docs": "https://docs.rsshub.app/routes/program-update",
+        "source": [
+          "/potplayer/PotPlayer/v4/Update2/UpdateCht.html"
+        ],
+        "target": "/daum/potplayer/Cht"
+      },
+      {
+        "title": "English",
+        "docs": "https://docs.rsshub.app/routes/program-update",
+        "source": [
+          "/potplayer/PotPlayer/v4/Update2/UpdateEng.html"
+        ],
+        "target": "/daum/potplayer/Eng"
+      },
+      {
+        "title": "Українська",
+        "docs": "https://docs.rsshub.app/routes/program-update",
+        "source": [
+          "/potplayer/PotPlayer/v4/Update2/UpdateEng.html"
+        ],
+        "target": "/daum/potplayer/Eng"
+      },
+      {
+        "title": "Русский",
+        "docs": "https://docs.rsshub.app/routes/program-update",
+        "source": [
+          "/potplayer/PotPlayer/v4/Update2/UpdateRus.html"
+        ],
+        "target": "/daum/potplayer/Rus"
+      },
+      {
+        "title": "Polski",
+        "docs": "https://docs.rsshub.app/routes/program-update",
+        "source": [
+          "/potplayer/PotPlayer/v4/Update2/UpdatePol.html"
+        ],
+        "target": "/daum/potplayer/Pol"
+      }
+    ]
+  },
   "dayanzai.me": {
     "_name": "大眼仔旭",
     ".": [
@@ -13958,21 +14177,6 @@
       }
     ]
   },
-  "dedao.cn": {
-    "_name": "得到",
-    ".": [
-      {
-        "title": "知识城邦",
-        "docs": "https://docs.rsshub.app/routes/new-media",
-        "source": [
-          "/knowledge/topic/:topic",
-          "/knowledge",
-          "/"
-        ],
-        "target": "/dedao/knowledge/:topic?/:type?"
-      }
-    ]
-  },
   "igetget.com": {
     "_name": "得到",
     ".": [
@@ -13991,6 +14195,21 @@
           "/"
         ],
         "target": "/dedao/list/:category?"
+      }
+    ]
+  },
+  "dedao.cn": {
+    "_name": "得到",
+    ".": [
+      {
+        "title": "知识城邦",
+        "docs": "https://docs.rsshub.app/routes/new-media",
+        "source": [
+          "/knowledge/topic/:topic",
+          "/knowledge",
+          "/"
+        ],
+        "target": "/dedao/knowledge/:topic?/:type?"
       }
     ]
   },
@@ -14957,14 +15176,6 @@
     "_name": "Discord",
     ".": [
       {
-        "title": "Quests",
-        "docs": "https://docs.rsshub.app/routes/social-media",
-        "source": [
-          "/quest-home"
-        ],
-        "target": "/discord/quests"
-      },
-      {
         "title": "Channel Messages",
         "docs": "https://docs.rsshub.app/routes/social-media",
         "source": [
@@ -14972,6 +15183,14 @@
           "/channels/:guildId/:channelId"
         ],
         "target": "/discord/channel/:channelId"
+      },
+      {
+        "title": "Quests",
+        "docs": "https://docs.rsshub.app/routes/social-media",
+        "source": [
+          "/quest-home"
+        ],
+        "target": "/discord/quests"
       }
     ]
   },
@@ -15134,20 +15353,20 @@
         "target": "/dongqiudi/daily"
       },
       {
-        "title": "足球赛果",
-        "docs": "https://docs.rsshub.app/routes/sport",
-        "source": [
-          "/team/*team"
-        ],
-        "target": "/dongqiudiparams=>`/dongqiudi/result/${params.team.replace(\".html\",\"\")}`"
-      },
-      {
         "title": "球员新闻",
         "docs": "https://docs.rsshub.app/routes/sport",
         "source": [
           "/player/*id"
         ],
         "target": "/dongqiudiparams=>`/dongqiudi/player_news/${params.id.replace(\".html\",\"\")}`"
+      },
+      {
+        "title": "足球赛果",
+        "docs": "https://docs.rsshub.app/routes/sport",
+        "source": [
+          "/team/*team"
+        ],
+        "target": "/dongqiudiparams=>`/dongqiudi/result/${params.team.replace(\".html\",\"\")}`"
       },
       {
         "title": "专题",
@@ -15216,24 +15435,6 @@
         "target": "/douban/movie/coming"
       }
     ],
-    "www": [
-      {
-        "title": "豆瓣榜单与集合",
-        "docs": "https://docs.rsshub.app/routes/social-media",
-        "source": [
-          "/subject_collection/:type"
-        ],
-        "target": "/douban/list/:type"
-      },
-      {
-        "title": "豆瓣小组",
-        "docs": "https://docs.rsshub.app/routes/social-media",
-        "source": [
-          "/group/:groupid"
-        ],
-        "target": "/douban/group/:groupid"
-      }
-    ],
     "book": [
       {
         "title": "豆瓣读书论坛",
@@ -15242,6 +15443,24 @@
           "/:id/discussion"
         ],
         "target": "/douban/:id/discussion"
+      }
+    ],
+    "www": [
+      {
+        "title": "豆瓣小组",
+        "docs": "https://docs.rsshub.app/routes/social-media",
+        "source": [
+          "/group/:groupid"
+        ],
+        "target": "/douban/group/:groupid"
+      },
+      {
+        "title": "豆瓣榜单与集合",
+        "docs": "https://docs.rsshub.app/routes/social-media",
+        "source": [
+          "/subject_collection/:type"
+        ],
+        "target": "/douban/list/:type"
       }
     ]
   },
@@ -15278,17 +15497,6 @@
   },
   "douyu.com": {
     "_name": "斗鱼直播",
-    "www": [
-      {
-        "title": "直播间开播",
-        "docs": "https://docs.rsshub.app/routes/live",
-        "source": [
-          "/:id",
-          "/"
-        ],
-        "target": "/douyu/room/:id"
-      }
-    ],
     "yuba": [
       {
         "title": "鱼吧帖子",
@@ -15309,6 +15517,17 @@
           "/"
         ],
         "target": "/douyu/post/:id"
+      }
+    ],
+    "www": [
+      {
+        "title": "直播间开播",
+        "docs": "https://docs.rsshub.app/routes/live",
+        "source": [
+          "/:id",
+          "/"
+        ],
+        "target": "/douyu/room/:id"
       }
     ]
   },
@@ -15617,6 +15836,14 @@
         "target": "/eastmoney/gerenzhongxin/cfh/:uid"
       },
       {
+        "title": "个人中心所有活动",
+        "docs": "https://docs.rsshub.app/routes/finance",
+        "source": [
+          "/"
+        ],
+        "target": "/eastmoney/gerenzhongxin/gather/:uid"
+      },
+      {
         "title": "个人中心帖子",
         "docs": "https://docs.rsshub.app/routes/finance",
         "source": [
@@ -15631,14 +15858,6 @@
           "/"
         ],
         "target": "/eastmoney/gerenzhongxin/trpl/:uid"
-      },
-      {
-        "title": "个人中心所有活动",
-        "docs": "https://docs.rsshub.app/routes/finance",
-        "source": [
-          "/"
-        ],
-        "target": "/eastmoney/gerenzhongxin/gather/:uid"
       }
     ],
     "caifuhao": [
@@ -15651,6 +15870,14 @@
         "target": "/eastmoney/gerenzhongxin/cfh/:uid"
       },
       {
+        "title": "个人中心所有活动",
+        "docs": "https://docs.rsshub.app/routes/finance",
+        "source": [
+          "/"
+        ],
+        "target": "/eastmoney/gerenzhongxin/gather/:uid"
+      },
+      {
         "title": "个人中心帖子",
         "docs": "https://docs.rsshub.app/routes/finance",
         "source": [
@@ -15665,14 +15892,6 @@
           "/"
         ],
         "target": "/eastmoney/gerenzhongxin/trpl/:uid"
-      },
-      {
-        "title": "个人中心所有活动",
-        "docs": "https://docs.rsshub.app/routes/finance",
-        "source": [
-          "/"
-        ],
-        "target": "/eastmoney/gerenzhongxin/gather/:uid"
       }
     ],
     "i": [
@@ -15685,6 +15904,14 @@
         "target": "/eastmoney/gerenzhongxin/cfh/:uid"
       },
       {
+        "title": "个人中心所有活动",
+        "docs": "https://docs.rsshub.app/routes/finance",
+        "source": [
+          "/:uid"
+        ],
+        "target": "/eastmoney/gerenzhongxin/gather/:uid"
+      },
+      {
         "title": "个人中心帖子",
         "docs": "https://docs.rsshub.app/routes/finance",
         "source": [
@@ -15699,14 +15926,6 @@
           "/:uid"
         ],
         "target": "/eastmoney/gerenzhongxin/trpl/:uid"
-      },
-      {
-        "title": "个人中心所有活动",
-        "docs": "https://docs.rsshub.app/routes/finance",
-        "source": [
-          "/:uid"
-        ],
-        "target": "/eastmoney/gerenzhongxin/gather/:uid"
       }
     ],
     "data": [
@@ -16064,19 +16283,6 @@
       }
     ]
   },
-  "businessreview.global": {
-    "_name": "The Economist",
-    ".": [
-      {
-        "title": "Global Business Review",
-        "docs": "https://docs.rsshub.app/routes/traditional-media",
-        "source": [
-          "/"
-        ],
-        "target": "/economist/global-business-review"
-      }
-    ]
-  },
   "economist.com": {
     "_name": "The Economist",
     ".": [
@@ -16096,6 +16302,19 @@
           "/:endpoint"
         ],
         "target": "/economist/:endpoint"
+      }
+    ]
+  },
+  "businessreview.global": {
+    "_name": "The Economist",
+    ".": [
+      {
+        "title": "Global Business Review",
+        "docs": "https://docs.rsshub.app/routes/traditional-media",
+        "source": [
+          "/"
+        ],
+        "target": "/economist/global-business-review"
       }
     ]
   },
@@ -17519,14 +17738,6 @@
     "_name": "Furstar",
     ".": [
       {
-        "title": "画师列表",
-        "docs": "https://docs.rsshub.app/routes/shopping",
-        "source": [
-          "/"
-        ],
-        "target": "/furstar/artists"
-      },
-      {
         "title": "已经出售的角色列表",
         "docs": "https://docs.rsshub.app/routes/shopping",
         "source": [
@@ -17534,6 +17745,14 @@
           "/archive.php"
         ],
         "target": "/furstar/archive/:lang"
+      },
+      {
+        "title": "画师列表",
+        "docs": "https://docs.rsshub.app/routes/shopping",
+        "source": [
+          "/"
+        ],
+        "target": "/furstar/artists"
       },
       {
         "title": "最新售卖角色列表",
@@ -17574,15 +17793,6 @@
         "target": "/futunn/live/English"
       },
       {
-        "title": "视频",
-        "docs": "https://docs.rsshub.app/routes/finance",
-        "source": [
-          "/main/video-list",
-          "/:lang/main/video-list"
-        ],
-        "target": "/futunn/video"
-      },
-      {
         "title": "要闻",
         "docs": "https://docs.rsshub.app/routes/finance",
         "source": [
@@ -17608,6 +17818,15 @@
           "/:lang/news-topics/:id/*"
         ],
         "target": "/futunn/topic/:id"
+      },
+      {
+        "title": "视频",
+        "docs": "https://docs.rsshub.app/routes/finance",
+        "source": [
+          "/main/video-list",
+          "/:lang/main/video-list"
+        ],
+        "target": "/futunn/video"
       }
     ]
   },
@@ -17752,6 +17971,14 @@
     "_name": "Ganjing World",
     ".": [
       {
+        "title": "Articles in a channel",
+        "docs": "https://docs.rsshub.app/routes/social-media",
+        "source": [
+          "/"
+        ],
+        "target": "/ganjingworld/channel/articles/:id"
+      },
+      {
         "title": "posts in a channel",
         "docs": "https://docs.rsshub.app/routes/social-media",
         "source": [
@@ -17774,14 +18001,6 @@
           "/"
         ],
         "target": "/ganjingworld/channel/videos/:id"
-      },
-      {
-        "title": "Articles in a channel",
-        "docs": "https://docs.rsshub.app/routes/social-media",
-        "source": [
-          "/"
-        ],
-        "target": "/ganjingworld/channel/articles/:id"
       }
     ]
   },
@@ -17816,34 +18035,7 @@
   },
   "gcores.com": {
     "_name": "机核网",
-    ".": [
-      {
-        "title": "播客",
-        "docs": "https://docs.rsshub.app/routes/new-media",
-        "source": [
-          "/categories/:category"
-        ],
-        "target": "/gcores/radios/:category"
-      }
-    ],
     "www": [
-      {
-        "title": "用户播客",
-        "docs": "https://docs.rsshub.app/routes/game",
-        "source": [
-          "/users/:id/content",
-          "/users/:id"
-        ],
-        "target": "/gcores/users/:id/radios"
-      },
-      {
-        "title": "用户动态",
-        "docs": "https://docs.rsshub.app/routes/game",
-        "source": [
-          "/users/:id/talks"
-        ],
-        "target": "/gcores/users/:id/talks"
-      },
       {
         "title": "文章",
         "docs": "https://docs.rsshub.app/routes/game",
@@ -18045,12 +18237,39 @@
         "target": "/gcores/gcores/topics/:id/recommend"
       },
       {
+        "title": "用户播客",
+        "docs": "https://docs.rsshub.app/routes/game",
+        "source": [
+          "/users/:id/content",
+          "/users/:id"
+        ],
+        "target": "/gcores/users/:id/radios"
+      },
+      {
+        "title": "用户动态",
+        "docs": "https://docs.rsshub.app/routes/game",
+        "source": [
+          "/users/:id/talks"
+        ],
+        "target": "/gcores/users/:id/talks"
+      },
+      {
         "title": "视频",
         "docs": "https://docs.rsshub.app/routes/game",
         "source": [
           "/videos"
         ],
         "target": "/gcores/gcores/videos"
+      }
+    ],
+    ".": [
+      {
+        "title": "播客",
+        "docs": "https://docs.rsshub.app/routes/new-media",
+        "source": [
+          "/categories/:category"
+        ],
+        "target": "/gcores/radios/:category"
       }
     ]
   },
@@ -18220,6 +18439,14 @@
     "_name": "格隆汇",
     ".": [
       {
+        "title": "最热文章",
+        "docs": "https://docs.rsshub.app/routes/finance",
+        "source": [
+          "/"
+        ],
+        "target": "/gelonghui/hot-article"
+      },
+      {
         "title": "实时快讯",
         "docs": "https://docs.rsshub.app/routes/finance",
         "source": [
@@ -18227,14 +18454,6 @@
           "/"
         ],
         "target": "/gelonghui/live"
-      },
-      {
-        "title": "最热文章",
-        "docs": "https://docs.rsshub.app/routes/finance",
-        "source": [
-          "/"
-        ],
-        "target": "/gelonghui/hot-article"
       },
       {
         "title": "主题文章",
@@ -18397,6 +18616,15 @@
         "target": "/github/activity/:user"
       },
       {
+        "title": "Github Advisory Database RSS",
+        "docs": "https://docs.rsshub.app/routes/programming",
+        "source": [
+          "/advisories",
+          "/"
+        ],
+        "target": "/github/advisor/data/:type?/:category?"
+      },
+      {
         "title": "Repo Branches",
         "docs": "https://docs.rsshub.app/routes/programming",
         "source": [
@@ -18406,6 +18634,15 @@
         "target": "/github/branches/:user/:repo"
       },
       {
+        "title": "Issue / Pull Request comments",
+        "docs": "https://docs.rsshub.app/routes/programming",
+        "source": [
+          "/:user/:repo/:type",
+          "/:user/:repo/:type/:number"
+        ],
+        "target": "/github/comments/:user/:repo/:number?"
+      },
+      {
         "title": "Repo Contributors",
         "docs": "https://docs.rsshub.app/routes/programming",
         "source": [
@@ -18413,6 +18650,16 @@
           "/:user/:repo"
         ],
         "target": "/github/contributors/:user/:repo"
+      },
+      {
+        "title": "Repo Discussions",
+        "docs": "https://docs.rsshub.app/routes/programming",
+        "source": [
+          "/:user/:repo/discussions",
+          "/:user/:repo/discussions/:id",
+          "/:user/:repo"
+        ],
+        "target": "/github/discussion/:user/:repo"
       },
       {
         "title": "File Commits",
@@ -18429,6 +18676,16 @@
           "/:user"
         ],
         "target": "/github/user/followers/:user"
+      },
+      {
+        "title": "Repo Issues",
+        "docs": "https://docs.rsshub.app/routes/programming",
+        "source": [
+          "/:user/:repo/issues",
+          "/:user/:repo/issues/:id",
+          "/:user/:repo"
+        ],
+        "target": "/github/issue/:user/:repo"
       },
       {
         "title": "Notifications",
@@ -18453,6 +18710,25 @@
           "/:user"
         ],
         "target": "/github/feed/:user"
+      },
+      {
+        "title": "Repo Pull Requests",
+        "docs": "https://docs.rsshub.app/routes/programming",
+        "source": [
+          "/:user/:repo/pulls",
+          "/:user/:repo/pulls/:id",
+          "/:user/:repo"
+        ],
+        "target": "/github/pull/:user/:repo"
+      },
+      {
+        "title": "Repo Pulse",
+        "docs": "https://docs.rsshub.app/routes/programming",
+        "source": [
+          "/:user/:repo/pulse",
+          "/:user/:repo/pulse/:period"
+        ],
+        "target": "/github/pulse/:user/:repo/:period?"
       },
       {
         "title": "Repository Event",
@@ -18488,71 +18764,6 @@
         "target": "/github/starred_repos/:user"
       },
       {
-        "title": "User Event",
-        "docs": "https://docs.rsshub.app/routes/programming",
-        "source": [
-          "/:username"
-        ],
-        "target": "/github/user_event/:username"
-      },
-      {
-        "title": "Issue / Pull Request comments",
-        "docs": "https://docs.rsshub.app/routes/programming",
-        "source": [
-          "/:user/:repo/:type",
-          "/:user/:repo/:type/:number"
-        ],
-        "target": "/github/comments/:user/:repo/:number?"
-      },
-      {
-        "title": "Repo Discussions",
-        "docs": "https://docs.rsshub.app/routes/programming",
-        "source": [
-          "/:user/:repo/discussions",
-          "/:user/:repo/discussions/:id",
-          "/:user/:repo"
-        ],
-        "target": "/github/discussion/:user/:repo"
-      },
-      {
-        "title": "Repo Issues",
-        "docs": "https://docs.rsshub.app/routes/programming",
-        "source": [
-          "/:user/:repo/issues",
-          "/:user/:repo/issues/:id",
-          "/:user/:repo"
-        ],
-        "target": "/github/issue/:user/:repo"
-      },
-      {
-        "title": "Repo Pull Requests",
-        "docs": "https://docs.rsshub.app/routes/programming",
-        "source": [
-          "/:user/:repo/pulls",
-          "/:user/:repo/pulls/:id",
-          "/:user/:repo"
-        ],
-        "target": "/github/pull/:user/:repo"
-      },
-      {
-        "title": "Github Advisory Database RSS",
-        "docs": "https://docs.rsshub.app/routes/programming",
-        "source": [
-          "/advisories",
-          "/"
-        ],
-        "target": "/github/advisor/data/:type?/:category?"
-      },
-      {
-        "title": "Repo Pulse",
-        "docs": "https://docs.rsshub.app/routes/programming",
-        "source": [
-          "/:user/:repo/pulse",
-          "/:user/:repo/pulse/:period"
-        ],
-        "target": "/github/pulse/:user/:repo/:period?"
-      },
-      {
         "title": "Topics",
         "docs": "https://docs.rsshub.app/routes/programming",
         "source": [
@@ -18567,6 +18778,14 @@
           "/trending"
         ],
         "target": "/github/trending/:since"
+      },
+      {
+        "title": "User Event",
+        "docs": "https://docs.rsshub.app/routes/programming",
+        "source": [
+          "/:username"
+        ],
+        "target": "/github/user_event/:username"
       },
       {
         "title": "Wiki History",
@@ -18878,40 +19097,6 @@
       }
     ]
   },
-  "caac.gov.cn": {
-    "_name": "深圳市罗湖区人民政府",
-    ".": [
-      {
-        "title": "公众留言",
-        "docs": "https://docs.rsshub.app/routes/government",
-        "source": [
-          "/HDJL/"
-        ],
-        "target": "/gov/caac/cjwt"
-      }
-    ]
-  },
-  "tqyb.com.cn": {
-    "_name": "深圳市罗湖区人民政府",
-    "www": [
-      {
-        "title": "广东省内城市预警信号",
-        "docs": "https://docs.rsshub.app/routes/forecast",
-        "source": [
-          "/gz/weatherAlarm/otherCity/"
-        ],
-        "target": "/gov/guangdong/tqyb/sncsyjxh"
-      },
-      {
-        "title": "突发性天气提示",
-        "docs": "https://docs.rsshub.app/routes/forecast",
-        "source": [
-          "/gz/weatherAlarm/suddenWeather/"
-        ],
-        "target": "/gov/guangdong/tqyb/tfxtq"
-      }
-    ]
-  },
   "ah.gov.cn": {
     "_name": "深圳市罗湖区人民政府",
     "kjt": [
@@ -19077,6 +19262,19 @@
           "/tzgg"
         ],
         "target": "/gov/beijing/jw/tzgg"
+      }
+    ]
+  },
+  "caac.gov.cn": {
+    "_name": "深圳市罗湖区人民政府",
+    ".": [
+      {
+        "title": "公众留言",
+        "docs": "https://docs.rsshub.app/routes/government",
+        "source": [
+          "/HDJL/"
+        ],
+        "target": "/gov/caac/cjwt"
       }
     ]
   },
@@ -19644,6 +19842,40 @@
       }
     ]
   },
+  "customs.gov.cn": {
+    "_name": "深圳市罗湖区人民政府",
+    "www": [
+      {
+        "title": "拍卖信息 / 海关法规 / 最新文件",
+        "docs": "https://docs.rsshub.app/routes/government",
+        "source": [
+          "/"
+        ],
+        "target": "/gov/customs/list"
+      }
+    ]
+  },
+  "tqyb.com.cn": {
+    "_name": "深圳市罗湖区人民政府",
+    "www": [
+      {
+        "title": "广东省内城市预警信号",
+        "docs": "https://docs.rsshub.app/routes/forecast",
+        "source": [
+          "/gz/weatherAlarm/otherCity/"
+        ],
+        "target": "/gov/guangdong/tqyb/sncsyjxh"
+      },
+      {
+        "title": "突发性天气提示",
+        "docs": "https://docs.rsshub.app/routes/forecast",
+        "source": [
+          "/gz/weatherAlarm/suddenWeather/"
+        ],
+        "target": "/gov/guangdong/tqyb/tfxtq"
+      }
+    ]
+  },
   "guizhou.gov.cn": {
     "_name": "深圳市罗湖区人民政府",
     "jyt": [
@@ -19655,6 +19887,19 @@
           "/zwgk/tzgg/index.html"
         ],
         "target": "/gov/guizhou/jyt/tzgg"
+      }
+    ]
+  },
+  "hangzhou.gov.cn": {
+    "_name": "深圳市罗湖区人民政府",
+    ".": [
+      {
+        "title": "政务服务公开",
+        "docs": "https://docs.rsshub.app/routes/government",
+        "source": [
+          "/col/col1256349/index.html"
+        ],
+        "target": "/gov/hangzhou/zwfw"
       }
     ]
   },
@@ -21130,6 +21375,14 @@
     "_name": "深圳市罗湖区人民政府",
     ".": [
       {
+        "title": "沟通交流",
+        "docs": "https://docs.rsshub.app/routes/finance",
+        "source": [
+          "/goutongjiaoliu/113456/113469/index.html"
+        ],
+        "target": "/gov/pbc/goutongjiaoliu"
+      },
+      {
         "title": "工作论文",
         "docs": "https://docs.rsshub.app/routes/finance",
         "source": [
@@ -21144,14 +21397,6 @@
           "/redianzhuanti/118742/4122386/4122510/index.html"
         ],
         "target": "/gov/pbc/zcyj"
-      },
-      {
-        "title": "沟通交流",
-        "docs": "https://docs.rsshub.app/routes/finance",
-        "source": [
-          "/goutongjiaoliu/113456/113469/index.html"
-        ],
-        "target": "/gov/pbc/goutongjiaoliu"
       }
     ]
   },
@@ -21526,32 +21771,6 @@
       }
     ]
   },
-  "customs.gov.cn": {
-    "_name": "深圳市罗湖区人民政府",
-    "www": [
-      {
-        "title": "拍卖信息 / 海关法规 / 最新文件",
-        "docs": "https://docs.rsshub.app/routes/government",
-        "source": [
-          "/"
-        ],
-        "target": "/gov/customs/list"
-      }
-    ]
-  },
-  "hangzhou.gov.cn": {
-    "_name": "深圳市罗湖区人民政府",
-    ".": [
-      {
-        "title": "政务服务公开",
-        "docs": "https://docs.rsshub.app/routes/government",
-        "source": [
-          "/col/col1256349/index.html"
-        ],
-        "target": "/gov/hangzhou/zwfw"
-      }
-    ]
-  },
   "gq.com": {
     "_name": "GQ",
     ".": [
@@ -21693,6 +21912,14 @@
     "_name": "Grist",
     ".": [
       {
+        "title": "Featured",
+        "docs": "https://docs.rsshub.app/routes/new-media",
+        "source": [
+          "/"
+        ],
+        "target": "/grist/featured"
+      },
+      {
         "title": "Latest Articles",
         "docs": "https://docs.rsshub.app/routes/new-media",
         "source": [
@@ -21715,14 +21942,6 @@
           "/:topic"
         ],
         "target": "/grist/topic/:topic"
-      },
-      {
-        "title": "Featured",
-        "docs": "https://docs.rsshub.app/routes/new-media",
-        "source": [
-          "/"
-        ],
-        "target": "/grist/featured"
       }
     ]
   },
@@ -21756,14 +21975,6 @@
     "_name": "观察者网",
     ".": [
       {
-        "title": "观学院",
-        "docs": "https://docs.rsshub.app/routes/new-media",
-        "source": [
-          "/"
-        ],
-        "target": "/guancha/:category?"
-      },
-      {
         "title": "头条",
         "docs": "https://docs.rsshub.app/routes/new-media",
         "source": [
@@ -21774,6 +21985,14 @@
       },
       {
         "title": "首页",
+        "docs": "https://docs.rsshub.app/routes/new-media",
+        "source": [
+          "/"
+        ],
+        "target": "/guancha/:category?"
+      },
+      {
+        "title": "观学院",
         "docs": "https://docs.rsshub.app/routes/new-media",
         "source": [
           "/"
@@ -21853,17 +22072,6 @@
   },
   "gxmzu.edu.cn": {
     "_name": "广西民族大学",
-    "library": [
-      {
-        "title": "图书馆最新消息",
-        "docs": "https://docs.rsshub.app/routes/university",
-        "source": [
-          "/news/news_list.jsp",
-          "/"
-        ],
-        "target": "/gxmzu/libzxxx"
-      }
-    ],
     "ai": [
       {
         "title": "人工智能学院通知公告",
@@ -21873,6 +22081,17 @@
           "/"
         ],
         "target": "/gxmzu/aitzgg"
+      }
+    ],
+    "library": [
+      {
+        "title": "图书馆最新消息",
+        "docs": "https://docs.rsshub.app/routes/university",
+        "source": [
+          "/news/news_list.jsp",
+          "/"
+        ],
+        "target": "/gxmzu/libzxxx"
       }
     ],
     "yjs": [
@@ -22072,24 +22291,6 @@
   },
   "hdu.edu.cn": {
     "_name": "杭州电子科技大学",
-    "computer": [
-      {
-        "title": "计算机学院 - 通知公告",
-        "docs": "https://docs.rsshub.app/routes/university",
-        "source": [
-          "/6738/list.htm"
-        ],
-        "target": "/hdu/cs"
-      },
-      {
-        "title": "计算机学院 - 研究生通知",
-        "docs": "https://docs.rsshub.app/routes/university",
-        "source": [
-          "/6769/list.htm"
-        ],
-        "target": "/hdu/cs/pg"
-      }
-    ],
     "auto": [
       {
         "title": "自动化学院",
@@ -22126,6 +22327,24 @@
           "/3726/list.htm"
         ],
         "target": "/hdu/auto/student"
+      }
+    ],
+    "computer": [
+      {
+        "title": "计算机学院 - 通知公告",
+        "docs": "https://docs.rsshub.app/routes/university",
+        "source": [
+          "/6738/list.htm"
+        ],
+        "target": "/hdu/cs"
+      },
+      {
+        "title": "计算机学院 - 研究生通知",
+        "docs": "https://docs.rsshub.app/routes/university",
+        "source": [
+          "/6769/list.htm"
+        ],
+        "target": "/hdu/cs/pg"
       }
     ]
   },
@@ -22659,15 +22878,6 @@
     "_name": "后续",
     ".": [
       {
-        "title": "Live",
-        "docs": "https://docs.rsshub.app/routes/new-media",
-        "source": [
-          "/lives/:id",
-          "/"
-        ],
-        "target": "/houxu/lives/:id"
-      },
-      {
         "title": "专栏",
         "docs": "https://docs.rsshub.app/routes/new-media",
         "source": [
@@ -22683,6 +22893,15 @@
           "/"
         ],
         "target": "/houxu/"
+      },
+      {
+        "title": "Live",
+        "docs": "https://docs.rsshub.app/routes/new-media",
+        "source": [
+          "/lives/:id",
+          "/"
+        ],
+        "target": "/houxu/lives/:id"
       },
       {
         "title": "跟踪",
@@ -22712,20 +22931,20 @@
     "_name": "Hpoi 手办维基",
     "www": [
       {
-        "title": "热门推荐",
-        "docs": "https://docs.rsshub.app/routes/anime",
-        "source": [
-          "/bannerItem/list"
-        ],
-        "target": "/hpoi/bannerItem"
-      },
-      {
         "title": "所有周边",
         "docs": "https://docs.rsshub.app/routes/anime",
         "source": [
           "/hobby/all"
         ],
         "target": "/hpoi/items/all"
+      },
+      {
+        "title": "热门推荐",
+        "docs": "https://docs.rsshub.app/routes/anime",
+        "source": [
+          "/bannerItem/list"
+        ],
+        "target": "/hpoi/bannerItem"
       }
     ]
   },
@@ -24150,6 +24369,19 @@
       }
     ]
   },
+  "arktca.com": {
+    "_name": "鹰角网络",
+    "aneot": [
+      {
+        "title": "回归线",
+        "docs": "https://docs.rsshub.app/routes/game",
+        "source": [
+          "/"
+        ],
+        "target": "/hypergryph/arknights/arktca"
+      }
+    ]
+  },
   "arknights.jp": {
     "_name": "鹰角网络",
     "ak": [
@@ -24161,19 +24393,6 @@
           "/"
         ],
         "target": "/hypergryph/arknights/japan"
-      }
-    ]
-  },
-  "arktca.com": {
-    "_name": "鹰角网络",
-    "aneot": [
-      {
-        "title": "回归线",
-        "docs": "https://docs.rsshub.app/routes/game",
-        "source": [
-          "/"
-        ],
-        "target": "/hypergryph/arknights/arktca"
       }
     ]
   },
@@ -24583,29 +24802,6 @@
       }
     ]
   },
-  "ikea.com": {
-    "_name": "IKEA",
-    ".": [
-      {
-        "title": "UK - New Product Release",
-        "docs": "https://docs.rsshub.app/routes/shopping",
-        "source": [
-          "/gb/en/new/new-products/",
-          "/"
-        ],
-        "target": "/ikea/gb/new"
-      },
-      {
-        "title": "UK - Offers",
-        "docs": "https://docs.rsshub.app/routes/shopping",
-        "source": [
-          "/gb/en/offers",
-          "/"
-        ],
-        "target": "/ikea/gb/offer"
-      }
-    ]
-  },
   "ikea.cn": {
     "_name": "IKEA",
     ".": [
@@ -24635,6 +24831,29 @@
           "/"
         ],
         "target": "/ikea/cn/new"
+      }
+    ]
+  },
+  "ikea.com": {
+    "_name": "IKEA",
+    ".": [
+      {
+        "title": "UK - New Product Release",
+        "docs": "https://docs.rsshub.app/routes/shopping",
+        "source": [
+          "/gb/en/new/new-products/",
+          "/"
+        ],
+        "target": "/ikea/gb/new"
+      },
+      {
+        "title": "UK - Offers",
+        "docs": "https://docs.rsshub.app/routes/shopping",
+        "source": [
+          "/gb/en/offers",
+          "/"
+        ],
+        "target": "/ikea/gb/offer"
       }
     ]
   },
@@ -24795,6 +25014,20 @@
       }
     ]
   },
+  "infoq.com": {
+    "_name": "InfoQ 中文",
+    "www": [
+      {
+        "title": "Presentations",
+        "docs": "https://docs.rsshub.app/routes/programming",
+        "source": [
+          "/presentations",
+          "/:conference/presentations"
+        ],
+        "target": "/infoqparams=>{const conference=params.conference;return`/presentations${conference?`/${conference}`:\"\"}`}"
+      }
+    ]
+  },
   "infoq.cn": {
     "_name": "InfoQ 中文",
     ".": [
@@ -24813,20 +25046,6 @@
           "/topic/:id"
         ],
         "target": "/infoq/topic/:id"
-      }
-    ]
-  },
-  "infoq.com": {
-    "_name": "InfoQ 中文",
-    "www": [
-      {
-        "title": "Presentations",
-        "docs": "https://docs.rsshub.app/routes/programming",
-        "source": [
-          "/presentations",
-          "/:conference/presentations"
-        ],
-        "target": "/infoqparams=>{const conference=params.conference;return`/presentations${conference?`/${conference}`:\"\"}`}"
       }
     ]
   },
@@ -24855,20 +25074,20 @@
     "_name": "INSPIRE",
     ".": [
       {
-        "title": "Literature Search",
-        "docs": "https://docs.rsshub.app/routes/journal",
-        "source": [
-          "/literature"
-        ],
-        "target": "/inspirehep(_params,url)=>`/inspirehep/literature/${new URL(url).searchParams.get(\"q\")}`"
-      },
-      {
         "title": "Author Search",
         "docs": "https://docs.rsshub.app/routes/journal",
         "source": [
           "/authors/:id"
         ],
         "target": "/inspirehep/authors/:id"
+      },
+      {
+        "title": "Literature Search",
+        "docs": "https://docs.rsshub.app/routes/journal",
+        "source": [
+          "/literature"
+        ],
+        "target": "/inspirehep(_params,url)=>`/inspirehep/literature/${new URL(url).searchParams.get(\"q\")}`"
       }
     ]
   },
@@ -25118,20 +25337,20 @@
         "target": "/iplaysoft/category/:slug"
       },
       {
-        "title": "标签",
-        "docs": "https://docs.rsshub.app/routes/program-update",
-        "source": [
-          "/tag/:slug"
-        ],
-        "target": "/iplaysoft/tag/:slug"
-      },
-      {
         "title": "首页",
         "docs": "https://docs.rsshub.app/routes/program-update",
         "source": [
           "/"
         ],
         "target": "/iplaysoft/"
+      },
+      {
+        "title": "标签",
+        "docs": "https://docs.rsshub.app/routes/program-update",
+        "source": [
+          "/tag/:slug"
+        ],
+        "target": "/iplaysoft/tag/:slug"
       }
     ]
   },
@@ -25178,54 +25397,6 @@
   "iresearch.com.cn": {
     "_name": "艾瑞咨询",
     "www": [
-      {
-        "title": "周度市场观察",
-        "docs": "https://docs.rsshub.app/routes/other",
-        "source": [
-          "/report.shtml"
-        ],
-        "target": "/iresearch(_,url)=>{const urlObj=new URL(url);const id=urlObj.searchParams.get(\"classId\")??urlObj.searchParams.get(\"channelId\")??urlObj.searchParams.get(\"cid\")??void 0;return`/iresearch/weekly${id?`/${id}`:\"\"}`}"
-      },
-      {
-        "title": "家电行业",
-        "docs": "https://docs.rsshub.app/routes/other",
-        "source": [
-          "/report.shtml"
-        ],
-        "target": "/iresearch/weekly/1"
-      },
-      {
-        "title": "服装行业",
-        "docs": "https://docs.rsshub.app/routes/other",
-        "source": [
-          "/report.shtml"
-        ],
-        "target": "/iresearch/weekly/2"
-      },
-      {
-        "title": "美妆行业",
-        "docs": "https://docs.rsshub.app/routes/other",
-        "source": [
-          "/report.shtml"
-        ],
-        "target": "/iresearch/weekly/3"
-      },
-      {
-        "title": "食品饮料行业",
-        "docs": "https://docs.rsshub.app/routes/other",
-        "source": [
-          "/report.shtml"
-        ],
-        "target": "/iresearch/weekly/4"
-      },
-      {
-        "title": "酒行业",
-        "docs": "https://docs.rsshub.app/routes/other",
-        "source": [
-          "/report.shtml"
-        ],
-        "target": "/iresearch/weekly/5"
-      },
       {
         "title": "研究报告",
         "docs": "https://docs.rsshub.app/routes/other",
@@ -25497,6 +25668,54 @@
           "/report.shtml"
         ],
         "target": "/iresearch/report/1/81"
+      },
+      {
+        "title": "周度市场观察",
+        "docs": "https://docs.rsshub.app/routes/other",
+        "source": [
+          "/report.shtml"
+        ],
+        "target": "/iresearch(_,url)=>{const urlObj=new URL(url);const id=urlObj.searchParams.get(\"classId\")??urlObj.searchParams.get(\"channelId\")??urlObj.searchParams.get(\"cid\")??void 0;return`/iresearch/weekly${id?`/${id}`:\"\"}`}"
+      },
+      {
+        "title": "家电行业",
+        "docs": "https://docs.rsshub.app/routes/other",
+        "source": [
+          "/report.shtml"
+        ],
+        "target": "/iresearch/weekly/1"
+      },
+      {
+        "title": "服装行业",
+        "docs": "https://docs.rsshub.app/routes/other",
+        "source": [
+          "/report.shtml"
+        ],
+        "target": "/iresearch/weekly/2"
+      },
+      {
+        "title": "美妆行业",
+        "docs": "https://docs.rsshub.app/routes/other",
+        "source": [
+          "/report.shtml"
+        ],
+        "target": "/iresearch/weekly/3"
+      },
+      {
+        "title": "食品饮料行业",
+        "docs": "https://docs.rsshub.app/routes/other",
+        "source": [
+          "/report.shtml"
+        ],
+        "target": "/iresearch/weekly/4"
+      },
+      {
+        "title": "酒行业",
+        "docs": "https://docs.rsshub.app/routes/other",
+        "source": [
+          "/report.shtml"
+        ],
+        "target": "/iresearch/weekly/5"
       }
     ]
   },
@@ -26068,6 +26287,14 @@
     "_name": "即刻",
     "web": [
       {
+        "title": "圈子 - 纯文字",
+        "docs": "https://docs.rsshub.app/routes/social-media",
+        "source": [
+          "/topic/:id"
+        ],
+        "target": "/jike/topic/text/:id"
+      },
+      {
         "title": "圈子",
         "docs": "https://docs.rsshub.app/routes/social-media",
         "source": [
@@ -26082,17 +26309,17 @@
           "/u/:uid"
         ],
         "target": "/jike/user/:uid"
-      },
+      }
+    ],
+    "m": [
       {
         "title": "圈子 - 纯文字",
         "docs": "https://docs.rsshub.app/routes/social-media",
         "source": [
-          "/topic/:id"
+          "/topics/:id"
         ],
         "target": "/jike/topic/text/:id"
-      }
-    ],
-    "m": [
+      },
       {
         "title": "圈子",
         "docs": "https://docs.rsshub.app/routes/social-media",
@@ -26108,14 +26335,6 @@
           "/users/:uid"
         ],
         "target": "/jike/user/:uid"
-      },
-      {
-        "title": "圈子 - 纯文字",
-        "docs": "https://docs.rsshub.app/routes/social-media",
-        "source": [
-          "/topics/:id"
-        ],
-        "target": "/jike/topic/text/:id"
       }
     ]
   },
@@ -26142,16 +26361,6 @@
   },
   "jin10.com": {
     "_name": "金十数据",
-    "xnews": [
-      {
-        "title": "主题文章",
-        "docs": "https://docs.rsshub.app/routes/finance",
-        "source": [
-          "/topic/:id"
-        ],
-        "target": "/jin10/topic/:id"
-      }
-    ],
     ".": [
       {
         "title": "外汇",
@@ -26168,6 +26377,16 @@
           "/"
         ],
         "target": "/jin10/:important?"
+      }
+    ],
+    "xnews": [
+      {
+        "title": "主题文章",
+        "docs": "https://docs.rsshub.app/routes/finance",
+        "source": [
+          "/topic/:id"
+        ],
+        "target": "/jin10/topic/:id"
       }
     ]
   },
@@ -27616,28 +27835,20 @@
     "_name": "掘金",
     ".": [
       {
-        "title": "小册",
-        "docs": "https://docs.rsshub.app/routes/programming",
-        "source": [
-          "/books"
-        ],
-        "target": "/juejin/books"
-      },
-      {
-        "title": "用户动态",
-        "docs": "https://docs.rsshub.app/routes/programming",
-        "source": [
-          "/user/:id"
-        ],
-        "target": "/juejin/dynamic/:id"
-      },
-      {
         "title": "AI 编程",
         "docs": "https://docs.rsshub.app/routes/programming",
         "source": [
           "/books"
         ],
         "target": "/juejin/aicoding/:tag?/:sort?"
+      },
+      {
+        "title": "小册",
+        "docs": "https://docs.rsshub.app/routes/programming",
+        "source": [
+          "/books"
+        ],
+        "target": "/juejin/books"
       },
       {
         "title": "分类",
@@ -27671,6 +27882,14 @@
           "/column/:id"
         ],
         "target": "/juejin/column/:id"
+      },
+      {
+        "title": "用户动态",
+        "docs": "https://docs.rsshub.app/routes/programming",
+        "source": [
+          "/user/:id"
+        ],
+        "target": "/juejin/dynamic/:id"
       },
       {
         "title": "用户文章",
@@ -28427,6 +28646,14 @@
     "_name": "蓝桥云课",
     ".": [
       {
+        "title": "作者发布的课程",
+        "docs": "https://docs.rsshub.app/routes/programming",
+        "source": [
+          "/users/:uid"
+        ],
+        "target": "/lanqiao/author/:uid"
+      },
+      {
         "title": "技术社区",
         "docs": "https://docs.rsshub.app/routes/programming",
         "source": [
@@ -28434,14 +28661,6 @@
           "/questions/topics/:id"
         ],
         "target": "/lanqiao/questions/:id"
-      },
-      {
-        "title": "作者发布的课程",
-        "docs": "https://docs.rsshub.app/routes/programming",
-        "source": [
-          "/users/:uid"
-        ],
-        "target": "/lanqiao/author/:uid"
       }
     ]
   },
@@ -28512,37 +28731,16 @@
       }
     ]
   },
-  "leetcode.cn": {
-    "_name": "LeetCode",
-    ".": [
-      {
-        "title": "Unknown",
-        "docs": "https://docs.rsshub.app/routes/programming",
-        "source": [
-          "/"
-        ],
-        "target": "/leetcode/dailyquestion/solution/cn"
-      },
-      {
-        "title": "Unknown",
-        "docs": "https://docs.rsshub.app/routes/programming",
-        "source": [
-          "/"
-        ],
-        "target": "/leetcode/dailyquestion/cn"
-      }
-    ]
-  },
   "leetcode.com": {
     "_name": "LeetCode",
     ".": [
       {
-        "title": "Unknown",
+        "title": "Articles",
         "docs": "https://docs.rsshub.app/routes/programming",
         "source": [
-          "/"
+          "/articles"
         ],
-        "target": "/leetcode/dailyquestion/solution/en"
+        "target": "/leetcode/articles"
       },
       {
         "title": "Unknown",
@@ -28553,12 +28751,33 @@
         "target": "/leetcode/dailyquestion/en"
       },
       {
-        "title": "Articles",
+        "title": "Unknown",
         "docs": "https://docs.rsshub.app/routes/programming",
         "source": [
-          "/articles"
+          "/"
         ],
-        "target": "/leetcode/articles"
+        "target": "/leetcode/dailyquestion/solution/en"
+      }
+    ]
+  },
+  "leetcode.cn": {
+    "_name": "LeetCode",
+    ".": [
+      {
+        "title": "Unknown",
+        "docs": "https://docs.rsshub.app/routes/programming",
+        "source": [
+          "/"
+        ],
+        "target": "/leetcode/dailyquestion/cn"
+      },
+      {
+        "title": "Unknown",
+        "docs": "https://docs.rsshub.app/routes/programming",
+        "source": [
+          "/"
+        ],
+        "target": "/leetcode/dailyquestion/solution/cn"
       }
     ]
   },
@@ -28942,19 +29161,19 @@
         "title": "Unknown",
         "docs": "https://docs.rsshub.app/routes/other",
         "source": [
-          "/thread/:id",
+          "/forum/:id",
           "/"
         ],
-        "target": "/lkong/thread/:id"
+        "target": "/lkong/forum/:id?/:digest?"
       },
       {
         "title": "Unknown",
         "docs": "https://docs.rsshub.app/routes/other",
         "source": [
-          "/forum/:id",
+          "/thread/:id",
           "/"
         ],
-        "target": "/lkong/forum/:id?/:digest?"
+        "target": "/lkong/thread/:id"
       }
     ]
   },
@@ -29216,46 +29435,9 @@
       }
     ]
   },
-  "luogu.com": {
-    "_name": "洛谷",
-    ".": [
-      {
-        "title": "用户动态",
-        "docs": "https://docs.rsshub.app/routes/programming",
-        "source": [
-          "/user/:uid"
-        ],
-        "target": "/luogu/user/feed/:uid"
-      },
-      {
-        "title": "用户文章",
-        "docs": "https://docs.rsshub.app/routes/programming",
-        "source": [
-          "/user/:uid"
-        ],
-        "target": "/luogu/user/article/:uid"
-      },
-      {
-        "title": "用户博客",
-        "docs": "https://docs.rsshub.app/routes/programming",
-        "source": [
-          "/blog/:name"
-        ],
-        "target": "/luogu/user/blog/:name"
-      }
-    ]
-  },
   "luogu.com.cn": {
     "_name": "洛谷",
     ".": [
-      {
-        "title": "用户动态",
-        "docs": "https://docs.rsshub.app/routes/programming",
-        "source": [
-          "/user/:uid"
-        ],
-        "target": "/luogu/user/feed/:uid"
-      },
       {
         "title": "比赛列表",
         "docs": "https://docs.rsshub.app/routes/programming",
@@ -29289,6 +29471,43 @@
           "/blog/:name"
         ],
         "target": "/luogu/user/blog/:name"
+      },
+      {
+        "title": "用户动态",
+        "docs": "https://docs.rsshub.app/routes/programming",
+        "source": [
+          "/user/:uid"
+        ],
+        "target": "/luogu/user/feed/:uid"
+      }
+    ]
+  },
+  "luogu.com": {
+    "_name": "洛谷",
+    ".": [
+      {
+        "title": "用户文章",
+        "docs": "https://docs.rsshub.app/routes/programming",
+        "source": [
+          "/user/:uid"
+        ],
+        "target": "/luogu/user/article/:uid"
+      },
+      {
+        "title": "用户博客",
+        "docs": "https://docs.rsshub.app/routes/programming",
+        "source": [
+          "/blog/:name"
+        ],
+        "target": "/luogu/user/blog/:name"
+      },
+      {
+        "title": "用户动态",
+        "docs": "https://docs.rsshub.app/routes/programming",
+        "source": [
+          "/user/:uid"
+        ],
+        "target": "/luogu/user/feed/:uid"
       }
     ]
   },
@@ -29467,6 +29686,15 @@
     "_name": "MangaDex",
     ".": [
       {
+        "title": "Single Manga Feed",
+        "docs": "https://docs.rsshub.app/routes/anime",
+        "source": [
+          "/title/:id/:suffix",
+          "/title/:id"
+        ],
+        "target": "/mangadex/manga/:id"
+      },
+      {
         "title": "MDList Feed",
         "docs": "https://docs.rsshub.app/routes/anime",
         "source": [
@@ -29489,15 +29717,6 @@
           "/titles/follows"
         ],
         "target": "/mangadex/user/follow/reading"
-      },
-      {
-        "title": "Single Manga Feed",
-        "docs": "https://docs.rsshub.app/routes/anime",
-        "source": [
-          "/title/:id/:suffix",
-          "/title/:id"
-        ],
-        "target": "/mangadex/manga/:id"
       }
     ]
   },
@@ -32230,6 +32449,27 @@
       }
     ]
   },
+  "miyoushe.com": {
+    "_name": "米哈游",
+    ".": [
+      {
+        "title": "米游社 - 同人榜",
+        "docs": "https://docs.rsshub.app/routes/game",
+        "source": [
+          "/:game/imgRanking/:forum_id/:ranking_id/:cate_id"
+        ],
+        "target": "/mihoyo/bbs/img-ranking/:game"
+      },
+      {
+        "title": "米游社 - 用户关注动态",
+        "docs": "https://docs.rsshub.app/routes/game",
+        "source": [
+          "/:game/timeline"
+        ],
+        "target": "/mihoyo/bbs/timeline"
+      }
+    ]
+  },
   "mihoyo.com": {
     "_name": "米哈游",
     "sr": [
@@ -32263,27 +32503,6 @@
           "/:location/news"
         ],
         "target": "/mihoyo/ys/:location"
-      }
-    ]
-  },
-  "miyoushe.com": {
-    "_name": "米哈游",
-    ".": [
-      {
-        "title": "米游社 - 同人榜",
-        "docs": "https://docs.rsshub.app/routes/game",
-        "source": [
-          "/:game/imgRanking/:forum_id/:ranking_id/:cate_id"
-        ],
-        "target": "/mihoyo/bbs/img-ranking/:game"
-      },
-      {
-        "title": "米游社 - 用户关注动态",
-        "docs": "https://docs.rsshub.app/routes/game",
-        "source": [
-          "/:game/timeline"
-        ],
-        "target": "/mihoyo/bbs/timeline"
       }
     ]
   },
@@ -32415,6 +32634,22 @@
     "_name": "MissKON",
     ".": [
       {
+        "title": "Posts",
+        "docs": "https://docs.rsshub.app/routes/picture",
+        "source": [
+          "/"
+        ],
+        "target": "/misskon/posts"
+      },
+      {
+        "title": "Tag",
+        "docs": "https://docs.rsshub.app/routes/picture",
+        "source": [
+          "/tag/:tag/"
+        ],
+        "target": "/misskon/tag/:tag"
+      },
+      {
         "title": "Top 3 days",
         "docs": "https://docs.rsshub.app/routes/picture",
         "source": [
@@ -32445,45 +32680,11 @@
           "/top60/"
         ],
         "target": "/misskon/top/60"
-      },
-      {
-        "title": "Posts",
-        "docs": "https://docs.rsshub.app/routes/picture",
-        "source": [
-          "/"
-        ],
-        "target": "/misskon/posts"
-      },
-      {
-        "title": "Tag",
-        "docs": "https://docs.rsshub.app/routes/picture",
-        "source": [
-          "/tag/:tag/"
-        ],
-        "target": "/misskon/tag/:tag"
       }
     ]
   },
   "mit.edu": {
     "_name": "Massachusetts Institute of Technology",
-    "scratch": [
-      {
-        "title": "Scratch User Projects",
-        "docs": "https://docs.rsshub.app/routes/social-media",
-        "source": [
-          "/users/:username/projects/"
-        ],
-        "target": "/mit/scratch/user-projects/:username"
-      },
-      {
-        "title": "Scratch User Comments",
-        "docs": "https://docs.rsshub.app/routes/social-media",
-        "source": [
-          "/users/:username/"
-        ],
-        "target": "/mit/scratch/user-comments/:username"
-      }
-    ],
     "hanlab": [
       {
         "title": "HAN Lab Blog",
@@ -32492,6 +32693,24 @@
           "/blog"
         ],
         "target": "/mit/hanlab/blog"
+      }
+    ],
+    "scratch": [
+      {
+        "title": "Scratch User Comments",
+        "docs": "https://docs.rsshub.app/routes/social-media",
+        "source": [
+          "/users/:username/"
+        ],
+        "target": "/mit/scratch/user-comments/:username"
+      },
+      {
+        "title": "Scratch User Projects",
+        "docs": "https://docs.rsshub.app/routes/social-media",
+        "source": [
+          "/users/:username/projects/"
+        ],
+        "target": "/mit/scratch/user-projects/:username"
       }
     ]
   },
@@ -32618,25 +32837,17 @@
   },
   "modelscope.cn": {
     "_name": "ModelScope 魔搭社区",
-    "www": [
+    "community": [
       {
-        "title": "研习社",
+        "title": "DevPress 官方社区",
         "docs": "https://docs.rsshub.app/routes/programming",
         "source": [
-          "/learn"
+          "/"
         ],
-        "target": "/modelscope/learn"
+        "target": "/modelscope/community"
       }
     ],
     ".": [
-      {
-        "title": "模型库",
-        "docs": "https://docs.rsshub.app/routes/programming",
-        "source": [
-          "/models"
-        ],
-        "target": "/modelscope/models"
-      },
       {
         "title": "数据集",
         "docs": "https://docs.rsshub.app/routes/programming",
@@ -32644,6 +32855,14 @@
           "/datasets"
         ],
         "target": "/modelscope/datasets"
+      },
+      {
+        "title": "模型库",
+        "docs": "https://docs.rsshub.app/routes/programming",
+        "source": [
+          "/models"
+        ],
+        "target": "/modelscope/models"
       },
       {
         "title": "创空间",
@@ -32654,14 +32873,14 @@
         "target": "/modelscope/studios"
       }
     ],
-    "community": [
+    "www": [
       {
-        "title": "DevPress 官方社区",
+        "title": "研习社",
         "docs": "https://docs.rsshub.app/routes/programming",
         "source": [
-          "/"
+          "/learn"
         ],
-        "target": "/modelscope/community"
+        "target": "/modelscope/learn"
       }
     ]
   },
@@ -32894,6 +33113,14 @@
     "_name": "快科技",
     "m": [
       {
+        "title": "更多分类",
+        "docs": "https://docs.rsshub.app/routes/new-media",
+        "source": [
+          "/"
+        ],
+        "target": "/mydrivers/zhibo"
+      },
+      {
         "title": "分类",
         "docs": "https://docs.rsshub.app/routes/new-media",
         "source": [
@@ -32908,14 +33135,6 @@
           "/newsclass.aspx"
         ],
         "target": "/mydrivers/rank"
-      },
-      {
-        "title": "更多分类",
-        "docs": "https://docs.rsshub.app/routes/new-media",
-        "source": [
-          "/"
-        ],
-        "target": "/mydrivers/zhibo"
       }
     ]
   },
@@ -33098,14 +33317,6 @@
     "_name": "National Geographic",
     ".": [
       {
-        "title": "Daily Selection",
-        "docs": "https://docs.rsshub.app/routes/picture",
-        "source": [
-          "/"
-        ],
-        "target": "/natgeo/dailyselection"
-      },
-      {
         "title": "Daily Photo",
         "docs": "https://docs.rsshub.app/routes/picture",
         "source": [
@@ -33113,6 +33324,14 @@
           "/"
         ],
         "target": "/natgeo/dailyphoto"
+      },
+      {
+        "title": "Daily Selection",
+        "docs": "https://docs.rsshub.app/routes/picture",
+        "source": [
+          "/"
+        ],
+        "target": "/natgeo/dailyselection"
       }
     ],
     "www": [
@@ -34077,20 +34296,6 @@
       }
     ]
   },
-  "nhk.or.jp": {
-    "_name": "NHK",
-    "www3": [
-      {
-        "title": "WORLD-JAPAN - Top Stories",
-        "docs": "https://docs.rsshub.app/routes/traditional-media",
-        "source": [
-          "/nhkworld/:lang/news/list/",
-          "/nhkworld/:lang/news/"
-        ],
-        "target": "/nhk/news/:lang"
-      }
-    ]
-  },
   "web.nhk": {
     "_name": "NHK",
     "news": [
@@ -34105,18 +34310,23 @@
       }
     ]
   },
+  "nhk.or.jp": {
+    "_name": "NHK",
+    "www3": [
+      {
+        "title": "WORLD-JAPAN - Top Stories",
+        "docs": "https://docs.rsshub.app/routes/traditional-media",
+        "source": [
+          "/nhkworld/:lang/news/list/",
+          "/nhkworld/:lang/news/"
+        ],
+        "target": "/nhk/news/:lang"
+      }
+    ]
+  },
   "niaogebiji.com": {
     "_name": "鸟哥笔记",
     ".": [
-      {
-        "title": "今日事",
-        "docs": "https://docs.rsshub.app/routes/new-media",
-        "source": [
-          "/",
-          "/bulletin"
-        ],
-        "target": "/niaogebiji/today"
-      },
       {
         "title": "分类目录",
         "docs": "https://docs.rsshub.app/routes/new-media",
@@ -34133,6 +34343,15 @@
           "/bulletin"
         ],
         "target": "/niaogebiji/"
+      },
+      {
+        "title": "今日事",
+        "docs": "https://docs.rsshub.app/routes/new-media",
+        "source": [
+          "/",
+          "/bulletin"
+        ],
+        "target": "/niaogebiji/today"
       }
     ]
   },
@@ -34219,41 +34438,9 @@
       }
     ]
   },
-  "nintendo.co.jp": {
-    "_name": "Nintendo",
-    ".": [
-      {
-        "title": "Unknown",
-        "docs": "https://docs.rsshub.app/routes/game",
-        "source": [
-          "/software/switch/index.html",
-          "/"
-        ],
-        "target": "/nintendo/eshop/jp"
-      },
-      {
-        "title": "Switch System Update（Japan）",
-        "docs": "https://docs.rsshub.app/routes/game",
-        "source": [
-          "/support/switch/system_update/index.html",
-          "/"
-        ],
-        "target": "/nintendo/system-update"
-      }
-    ]
-  },
   "nintendo.com": {
     "_name": "Nintendo",
     ".": [
-      {
-        "title": "Unknown",
-        "docs": "https://docs.rsshub.app/routes/game",
-        "source": [
-          "/store/games",
-          "/"
-        ],
-        "target": "/nintendo/eshop/us"
-      },
       {
         "title": "Nintendo Direct",
         "docs": "https://docs.rsshub.app/routes/game",
@@ -34262,6 +34449,37 @@
           "/"
         ],
         "target": "/nintendo/direct"
+      },
+      {
+        "title": "Unknown",
+        "docs": "https://docs.rsshub.app/routes/game",
+        "source": [
+          "/store/games",
+          "/"
+        ],
+        "target": "/nintendo/eshop/us"
+      }
+    ]
+  },
+  "nintendoswitch.com.cn": {
+    "_name": "Nintendo",
+    ".": [
+      {
+        "title": "Unknown",
+        "docs": "https://docs.rsshub.app/routes/game",
+        "source": [
+          "/software",
+          "/"
+        ],
+        "target": "/nintendo/eshop/cn"
+      },
+      {
+        "title": "首页资讯（中国）",
+        "docs": "https://docs.rsshub.app/routes/game",
+        "source": [
+          "/"
+        ],
+        "target": "/nintendo/news/china"
       }
     ]
   },
@@ -34288,25 +34506,26 @@
       }
     ]
   },
-  "nintendoswitch.com.cn": {
+  "nintendo.co.jp": {
     "_name": "Nintendo",
     ".": [
       {
         "title": "Unknown",
         "docs": "https://docs.rsshub.app/routes/game",
         "source": [
-          "/software",
+          "/software/switch/index.html",
           "/"
         ],
-        "target": "/nintendo/eshop/cn"
+        "target": "/nintendo/eshop/jp"
       },
       {
-        "title": "首页资讯（中国）",
+        "title": "Switch System Update（Japan）",
         "docs": "https://docs.rsshub.app/routes/game",
         "source": [
+          "/support/switch/system_update/index.html",
           "/"
         ],
-        "target": "/nintendo/news/china"
+        "target": "/nintendo/system-update"
       }
     ]
   },
@@ -34353,26 +34572,6 @@
   },
   "nju.edu.cn": {
     "_name": "南京大学",
-    "rczp": [
-      {
-        "title": "人才招聘网",
-        "docs": "https://docs.rsshub.app/routes/university",
-        "source": [
-          "/sylm/:type/index.html"
-        ],
-        "target": "/nju/rczp/:type"
-      }
-    ],
-    "jw": [
-      {
-        "title": "本科生院",
-        "docs": "https://docs.rsshub.app/routes/university",
-        "source": [
-          "/:type/list.htm"
-        ],
-        "target": "/nju/jw/:type"
-      }
-    ],
     "admission": [
       {
         "title": "本科迎新",
@@ -34448,6 +34647,26 @@
         "target": "/nju/jjc"
       }
     ],
+    "jw": [
+      {
+        "title": "本科生院",
+        "docs": "https://docs.rsshub.app/routes/university",
+        "source": [
+          "/:type/list.htm"
+        ],
+        "target": "/nju/jw/:type"
+      }
+    ],
+    "rczp": [
+      {
+        "title": "人才招聘网",
+        "docs": "https://docs.rsshub.app/routes/university",
+        "source": [
+          "/sylm/:type/index.html"
+        ],
+        "target": "/nju/rczp/:type"
+      }
+    ],
     "zcc": [
       {
         "title": "资产管理处",
@@ -34490,17 +34709,6 @@
   },
   "njxzc.edu.cn": {
     "_name": "南京晓庄学院",
-    "lib": [
-      {
-        "title": "图书馆通知公告",
-        "docs": "https://docs.rsshub.app/routes/university",
-        "source": [
-          "/pxyhd/list.htm",
-          "/"
-        ],
-        "target": "/njxzc/libtzgg"
-      }
-    ],
     "www": [
       {
         "title": "官网通知公告",
@@ -34510,6 +34718,17 @@
           "/"
         ],
         "target": "/njxzc/tzgg"
+      }
+    ],
+    "lib": [
+      {
+        "title": "图书馆通知公告",
+        "docs": "https://docs.rsshub.app/routes/university",
+        "source": [
+          "/pxyhd/list.htm",
+          "/"
+        ],
+        "target": "/njxzc/libtzgg"
       }
     ]
   },
@@ -35244,6 +35463,40 @@
   },
   "nowcoder.com": {
     "_name": "牛客网",
+    ".": [
+      {
+        "title": "面经",
+        "docs": "https://docs.rsshub.app/routes/bbs",
+        "source": [
+          "/"
+        ],
+        "target": "/nowcoder/experience"
+      },
+      {
+        "title": "实习广场 & 社招广场",
+        "docs": "https://docs.rsshub.app/routes/bbs",
+        "source": [
+          "/"
+        ],
+        "target": "/nowcoder/jobcenter"
+      },
+      {
+        "title": "求职推荐",
+        "docs": "https://docs.rsshub.app/routes/bbs",
+        "source": [
+          "/"
+        ],
+        "target": "/nowcoder/recommend"
+      },
+      {
+        "title": "校招日程",
+        "docs": "https://docs.rsshub.app/routes/bbs",
+        "source": [
+          "/"
+        ],
+        "target": "/nowcoder/schedule"
+      }
+    ],
     "mnowpick": [
       {
         "title": "牛客热榜",
@@ -35262,40 +35515,6 @@
           "/interview/"
         ],
         "target": "/nowcoder/interview/:jobId"
-      }
-    ],
-    ".": [
-      {
-        "title": "求职推荐",
-        "docs": "https://docs.rsshub.app/routes/bbs",
-        "source": [
-          "/"
-        ],
-        "target": "/nowcoder/recommend"
-      },
-      {
-        "title": "校招日程",
-        "docs": "https://docs.rsshub.app/routes/bbs",
-        "source": [
-          "/"
-        ],
-        "target": "/nowcoder/schedule"
-      },
-      {
-        "title": "面经",
-        "docs": "https://docs.rsshub.app/routes/bbs",
-        "source": [
-          "/"
-        ],
-        "target": "/nowcoder/experience"
-      },
-      {
-        "title": "实习广场 & 社招广场",
-        "docs": "https://docs.rsshub.app/routes/bbs",
-        "source": [
-          "/"
-        ],
-        "target": "/nowcoder/jobcenter"
       }
     ]
   },
@@ -35549,7 +35768,7 @@
         "source": [
           "/"
         ],
-        "target": "/nytimes/rss/:cat?"
+        "target": "/nytimes/:lang?"
       },
       {
         "title": "News",
@@ -35557,7 +35776,7 @@
         "source": [
           "/"
         ],
-        "target": "/nytimes/:lang?"
+        "target": "/nytimes/rss/:cat?"
       }
     ]
   },
@@ -35591,23 +35810,6 @@
     "_name": "Odaily 星球日报",
     ".": [
       {
-        "title": "快讯",
-        "docs": "https://docs.rsshub.app/routes/new-media",
-        "source": [
-          "/newsflash",
-          "/"
-        ],
-        "target": "/odaily/newsflash"
-      },
-      {
-        "title": "搜索快讯",
-        "docs": "https://docs.rsshub.app/routes/new-media",
-        "source": [
-          "/search/:keyword"
-        ],
-        "target": "/odaily/search/news/:keyword"
-      },
-      {
         "title": "活动",
         "docs": "https://docs.rsshub.app/routes/new-media",
         "source": [
@@ -35617,12 +35819,29 @@
         "target": "/odaily/activity"
       },
       {
+        "title": "快讯",
+        "docs": "https://docs.rsshub.app/routes/new-media",
+        "source": [
+          "/newsflash",
+          "/"
+        ],
+        "target": "/odaily/newsflash"
+      },
+      {
         "title": "文章",
         "docs": "https://docs.rsshub.app/routes/new-media",
         "source": [
           "/"
         ],
         "target": "/odaily/:id?"
+      },
+      {
+        "title": "搜索快讯",
+        "docs": "https://docs.rsshub.app/routes/new-media",
+        "source": [
+          "/search/:keyword"
+        ],
+        "target": "/odaily/search/news/:keyword"
       },
       {
         "title": "用户文章",
@@ -35757,35 +35976,6 @@
   },
   "oschina.net": {
     "_name": "开源中国",
-    "my": [
-      {
-        "title": "用户博客",
-        "docs": "https://docs.rsshub.app/routes/programming",
-        "source": [
-          "/u/:uid",
-          "/:uid"
-        ],
-        "target": "/oschina/u/:uid"
-      }
-    ],
-    ".": [
-      {
-        "title": "资讯",
-        "docs": "https://docs.rsshub.app/routes/programming",
-        "source": [
-          "/"
-        ],
-        "target": "/oschina/news"
-      },
-      {
-        "title": "问答主题",
-        "docs": "https://docs.rsshub.app/routes/programming",
-        "source": [
-          "/question/topic/:topic"
-        ],
-        "target": "/oschina/topic/:topic"
-      }
-    ],
     "www": [
       {
         "title": "专栏",
@@ -35818,6 +36008,35 @@
           "/"
         ],
         "target": "/oschina/event/latest"
+      }
+    ],
+    ".": [
+      {
+        "title": "资讯",
+        "docs": "https://docs.rsshub.app/routes/programming",
+        "source": [
+          "/"
+        ],
+        "target": "/oschina/news"
+      },
+      {
+        "title": "问答主题",
+        "docs": "https://docs.rsshub.app/routes/programming",
+        "source": [
+          "/question/topic/:topic"
+        ],
+        "target": "/oschina/topic/:topic"
+      }
+    ],
+    "my": [
+      {
+        "title": "用户博客",
+        "docs": "https://docs.rsshub.app/routes/programming",
+        "source": [
+          "/u/:uid",
+          "/:uid"
+        ],
+        "target": "/oschina/u/:uid"
       }
     ]
   },
@@ -36643,14 +36862,6 @@
     "_name": "PANews",
     ".": [
       {
-        "title": "快讯",
-        "docs": "https://docs.rsshub.app/routes/new-media",
-        "source": [
-          "/"
-        ],
-        "target": "/panewslab/news"
-      },
-      {
         "title": "专栏",
         "docs": "https://docs.rsshub.app/routes/new-media",
         "source": [
@@ -36665,6 +36876,14 @@
           "/"
         ],
         "target": "/panewslab/column/:id"
+      },
+      {
+        "title": "快讯",
+        "docs": "https://docs.rsshub.app/routes/new-media",
+        "source": [
+          "/"
+        ],
+        "target": "/panewslab/news"
       },
       {
         "title": "深度",
@@ -36697,14 +36916,6 @@
   "papers.cool": {
     "_name": "Cool Papers",
     ".": [
-      {
-        "title": "arXiv Paper queryed by Keyword",
-        "docs": "https://docs.rsshub.app/routes/journal",
-        "source": [
-          "/arxiv/search?highlight=1&query=*&sort=0"
-        ],
-        "target": "/papers/papers/query/:keyword"
-      },
       {
         "title": "Category",
         "docs": "https://docs.rsshub.app/routes/journal",
@@ -38040,6 +38251,14 @@
           "/arxiv/econ.TH"
         ],
         "target": "/papers/category/arxiv/econ.TH"
+      },
+      {
+        "title": "arXiv Paper queryed by Keyword",
+        "docs": "https://docs.rsshub.app/routes/journal",
+        "source": [
+          "/arxiv/search?highlight=1&query=*&sort=0"
+        ],
+        "target": "/papers/papers/query/:keyword"
       }
     ]
   },
@@ -38365,6 +38584,27 @@
       }
     ]
   },
+  "picuki.com": {
+    "_name": "TikTok",
+    "www": [
+      {
+        "title": "User Profile - Picuki",
+        "docs": "https://docs.rsshub.app/routes/social-media",
+        "source": [
+          "/profile/:id"
+        ],
+        "target": "/picuki/profile/:id"
+      },
+      {
+        "title": "User Profile - Picuki",
+        "docs": "https://docs.rsshub.app/routes/social-media",
+        "source": [
+          "/story/:id"
+        ],
+        "target": "/picuki/profile/:id/story"
+      }
+    ]
+  },
   "pikabu.ru": {
     "_name": "Pikabu",
     ".": [
@@ -38619,15 +38859,6 @@
         "target": "/pixiv/user/illustfollows"
       },
       {
-        "title": "User Activity",
-        "docs": "https://docs.rsshub.app/routes/social-media",
-        "source": [
-          "/users/:id",
-          "/en/users/:id"
-        ],
-        "target": "/pixiv/user/:id"
-      },
-      {
         "title": "Novel Series",
         "docs": "https://docs.rsshub.app/routes/social-media",
         "source": [
@@ -38656,6 +38887,15 @@
           "/en/users/:id"
         ],
         "target": "/pixiv/user/novels/:id/true"
+      },
+      {
+        "title": "User Activity",
+        "docs": "https://docs.rsshub.app/routes/social-media",
+        "source": [
+          "/users/:id",
+          "/en/users/:id"
+        ],
+        "target": "/pixiv/user/:id"
       }
     ]
   },
@@ -38840,14 +39080,6 @@
     "_name": "Plurk",
     ".": [
       {
-        "title": "Topic",
-        "docs": "https://docs.rsshub.app/routes/social-media",
-        "source": [
-          "/topic/:topic"
-        ],
-        "target": "/plurk/topic/:topic"
-      },
-      {
         "title": "Anonymous",
         "docs": "https://docs.rsshub.app/routes/social-media",
         "source": [
@@ -38870,6 +39102,14 @@
           "/news"
         ],
         "target": "/plurk/news"
+      },
+      {
+        "title": "Topic",
+        "docs": "https://docs.rsshub.app/routes/social-media",
+        "source": [
+          "/topic/:topic"
+        ],
+        "target": "/plurk/topic/:topic"
       }
     ]
   },
@@ -39454,15 +39694,6 @@
     "_name": "公視新聞網",
     "news": [
       {
-        "title": "整理報導",
-        "docs": "https://docs.rsshub.app/routes/traditional-media",
-        "source": [
-          "/live/:id",
-          "/"
-        ],
-        "target": "/pts/live/:id"
-      },
-      {
         "title": "專題策展",
         "docs": "https://docs.rsshub.app/routes/traditional-media",
         "source": [
@@ -39470,6 +39701,15 @@
           "/"
         ],
         "target": "/pts/curations"
+      },
+      {
+        "title": "整理報導",
+        "docs": "https://docs.rsshub.app/routes/traditional-media",
+        "source": [
+          "/live/:id",
+          "/"
+        ],
+        "target": "/pts/live/:id"
       },
       {
         "title": "數位敘事",
@@ -39627,20 +39867,20 @@
     "_name": "量子位",
     ".": [
       {
-        "title": "标签",
-        "docs": "https://docs.rsshub.app/routes/new-media",
-        "source": [
-          "/tag/:tag"
-        ],
-        "target": "/qbitai/tag/:tag"
-      },
-      {
         "title": "分类",
         "docs": "https://docs.rsshub.app/routes/new-media",
         "source": [
           "/category/:category"
         ],
         "target": "/qbitai/category/:category"
+      },
+      {
+        "title": "标签",
+        "docs": "https://docs.rsshub.app/routes/new-media",
+        "source": [
+          "/tag/:tag"
+        ],
+        "target": "/qbitai/tag/:tag"
       }
     ]
   },
@@ -39801,16 +40041,6 @@
   },
   "qq.com": {
     "_name": "腾讯网",
-    "pd": [
-      {
-        "title": "腾讯频道",
-        "docs": "https://docs.rsshub.app/routes/bbs",
-        "source": [
-          "/"
-        ],
-        "target": "/qq/pd/guild/:id/:sub?/:sort?"
-      }
-    ],
     "ac": [
       {
         "title": "Unknown",
@@ -39942,6 +40172,16 @@
           "/omn/author/:mid"
         ],
         "target": "/tencent/news/author/:mid"
+      }
+    ],
+    "pd": [
+      {
+        "title": "腾讯频道",
+        "docs": "https://docs.rsshub.app/routes/bbs",
+        "source": [
+          "/"
+        ],
+        "target": "/qq/pd/guild/:id/:sub?/:sort?"
       }
     ],
     "new": [
@@ -40643,20 +40883,20 @@
     "_name": "Science Magazine",
     ".": [
       {
-        "title": "Cover Story",
-        "docs": "https://docs.rsshub.app/routes/journal",
-        "source": [
-          "/"
-        ],
-        "target": "/science/cover"
-      },
-      {
         "title": "Blogs",
         "docs": "https://docs.rsshub.app/routes/journal",
         "source": [
           "/blogs/:name"
         ],
         "target": "/science/blogs/:name"
+      },
+      {
+        "title": "Cover Story",
+        "docs": "https://docs.rsshub.app/routes/journal",
+        "source": [
+          "/"
+        ],
+        "target": "/science/cover"
       },
       {
         "title": "Current Issue",
@@ -40989,20 +41229,20 @@
     "_name": "SegmentFault",
     ".": [
       {
-        "title": "频道",
-        "docs": "https://docs.rsshub.app/routes/programming",
-        "source": [
-          "/channel/:name"
-        ],
-        "target": "/segmentfault/channel/:name"
-      },
-      {
         "title": "博客",
         "docs": "https://docs.rsshub.app/routes/programming",
         "source": [
           "/t/:tag/blogs"
         ],
         "target": "/segmentfault/blogs/:tag"
+      },
+      {
+        "title": "频道",
+        "docs": "https://docs.rsshub.app/routes/programming",
+        "source": [
+          "/channel/:name"
+        ],
+        "target": "/segmentfault/channel/:name"
       },
       {
         "title": "用户",
@@ -42679,6 +42919,19 @@
       }
     ]
   },
+  "sotwe.com": {
+    "_name": "X (Twitter)",
+    "www": [
+      {
+        "title": "User timeline - Sotwe",
+        "docs": "https://docs.rsshub.app/routes/social-media",
+        "source": [
+          "/:id"
+        ],
+        "target": "/sotwe/user/:id"
+      }
+    ]
+  },
   "soundofhope.org": {
     "_name": "希望之声",
     ".": [
@@ -43214,14 +43467,6 @@
     "_name": "少数派 sspai",
     ".": [
       {
-        "title": "会员社区",
-        "docs": "https://docs.rsshub.app/routes/new-media",
-        "source": [
-          "/community"
-        ],
-        "target": "/sspai/prime/community"
-      },
-      {
         "title": "作者动态",
         "docs": "https://docs.rsshub.app/routes/new-media",
         "source": [
@@ -43270,6 +43515,14 @@
         "target": "/sspai/matrix"
       },
       {
+        "title": "会员社区",
+        "docs": "https://docs.rsshub.app/routes/new-media",
+        "source": [
+          "/community"
+        ],
+        "target": "/sspai/prime/community"
+      },
+      {
         "title": "付费专栏文章更新",
         "docs": "https://docs.rsshub.app/routes/new-media",
         "source": [
@@ -43278,6 +43531,14 @@
           "/series/:id/metadata"
         ],
         "target": "/sspai/series/:id"
+      },
+      {
+        "title": "最新上架付费专栏",
+        "docs": "https://docs.rsshub.app/routes/new-media",
+        "source": [
+          "/series"
+        ],
+        "target": "/sspai/series"
       },
       {
         "title": "标签订阅",
@@ -43302,14 +43563,6 @@
           "/topics"
         ],
         "target": "/sspai/topics"
-      },
-      {
-        "title": "最新上架付费专栏",
-        "docs": "https://docs.rsshub.app/routes/new-media",
-        "source": [
-          "/series"
-        ],
-        "target": "/sspai/series"
       }
     ],
     "shortcuts": [
@@ -43652,6 +43905,14 @@
     "_name": "Steam",
     ".": [
       {
+        "title": "Community Hub",
+        "docs": "https://docs.rsshub.app/routes/game",
+        "source": [
+          "/app/:appid"
+        ],
+        "target": "/steam/appcommunityfeed/:appid"
+      },
+      {
         "title": "News",
         "docs": "https://docs.rsshub.app/routes/game",
         "source": [
@@ -43661,14 +43922,6 @@
           "/app/:appid/news"
         ],
         "target": "/steam/news/:appid"
-      },
-      {
-        "title": "Community Hub",
-        "docs": "https://docs.rsshub.app/routes/game",
-        "source": [
-          "/app/:appid"
-        ],
-        "target": "/steam/appcommunityfeed/:appid"
       },
       {
         "title": "Sharefile Changelog",
@@ -43951,16 +44204,6 @@
   },
   "sustech.edu.cn": {
     "_name": "南方科技大学",
-    "gs": [
-      {
-        "title": "研究生网通知公告",
-        "docs": "https://docs.rsshub.app/routes/university",
-        "source": [
-          "/"
-        ],
-        "target": "/sustech/yjs"
-      }
-    ],
     "biddingoffice": [
       {
         "title": "采购与招标管理部",
@@ -43980,6 +44223,16 @@
         ],
         "target": "/sustech/newshub-zh"
       }
+    ],
+    "gs": [
+      {
+        "title": "研究生网通知公告",
+        "docs": "https://docs.rsshub.app/routes/university",
+        "source": [
+          "/"
+        ],
+        "target": "/sustech/yjs"
+      }
     ]
   },
   "swissinfo.ch": {
@@ -43998,17 +44251,6 @@
   },
   "swjtu.edu.cn": {
     "_name": "西南交通大学",
-    "jiuye": [
-      {
-        "title": "就业招聘信息",
-        "docs": "https://docs.rsshub.app/routes/university",
-        "source": [
-          "/career",
-          "/"
-        ],
-        "target": "/swjtu/jyzpxx"
-      }
-    ],
     "gsee": [
       {
         "title": "地球科学与工程学院",
@@ -44028,6 +44270,17 @@
           "/"
         ],
         "target": "/swjtu/jwc"
+      }
+    ],
+    "jiuye": [
+      {
+        "title": "就业招聘信息",
+        "docs": "https://docs.rsshub.app/routes/university",
+        "source": [
+          "/career",
+          "/"
+        ],
+        "target": "/swjtu/jyzpxx"
       }
     ],
     "scai": [
@@ -44120,6 +44373,38 @@
   },
   "syosetu.com": {
     "_name": "Syosetu",
+    "dev": [
+      {
+        "title": "なろう小説 API の更新履歴",
+        "docs": "https://docs.rsshub.app/routes/program-update",
+        "source": [
+          "/"
+        ],
+        "target": "/syosetu/dev"
+      }
+    ],
+    "ncode": [
+      {
+        "title": "Novel Updates",
+        "docs": "https://docs.rsshub.app/routes/reading",
+        "source": [
+          "/:ncode",
+          "/:ncode/:chapter"
+        ],
+        "target": "/syosetu/:ncode"
+      }
+    ],
+    "novel18": [
+      {
+        "title": "Novel Updates",
+        "docs": "https://docs.rsshub.app/routes/reading",
+        "source": [
+          "/:ncode",
+          "/:ncode/:chapter"
+        ],
+        "target": "/syosetu/:ncode"
+      }
+    ],
     "noc": [
       {
         "title": "R18 Rankings",
@@ -44567,38 +44852,6 @@
         ],
         "target": "/syosetu/ranking/isekai/daily_o_total?limit=5"
       }
-    ],
-    "dev": [
-      {
-        "title": "なろう小説 API の更新履歴",
-        "docs": "https://docs.rsshub.app/routes/program-update",
-        "source": [
-          "/"
-        ],
-        "target": "/syosetu/dev"
-      }
-    ],
-    "ncode": [
-      {
-        "title": "Novel Updates",
-        "docs": "https://docs.rsshub.app/routes/reading",
-        "source": [
-          "/:ncode",
-          "/:ncode/:chapter"
-        ],
-        "target": "/syosetu/:ncode"
-      }
-    ],
-    "novel18": [
-      {
-        "title": "Novel Updates",
-        "docs": "https://docs.rsshub.app/routes/reading",
-        "source": [
-          "/:ncode",
-          "/:ncode/:chapter"
-        ],
-        "target": "/syosetu/:ncode"
-      }
     ]
   },
   "sysu.edu.cn": {
@@ -44626,39 +44879,6 @@
   },
   "szse.cn": {
     "_name": "深圳证券交易所",
-    ".": [
-      {
-        "title": "问询函件",
-        "docs": "https://docs.rsshub.app/routes/finance",
-        "source": [
-          "/disclosure/supervision/inquire/index.html",
-          "/"
-        ],
-        "target": "/szse/inquire"
-      },
-      {
-        "title": "上市公告 - 可转换债券",
-        "docs": "https://docs.rsshub.app/routes/finance",
-        "source": [
-          "/disclosure/notice/company/index.html",
-          "/"
-        ],
-        "target": "/szse/notice"
-      }
-    ],
-    "listing": [
-      {
-        "title": "创业板项目动态",
-        "docs": "https://docs.rsshub.app/routes/finance",
-        "source": [
-          "/projectdynamic/1/index.html",
-          "/projectdynamic/2/index.html",
-          "/projectdynamic/3/index.html",
-          "/"
-        ],
-        "target": "/szse/projectdynamic/:type?/:stage?/:status?"
-      }
-    ],
     "www": [
       {
         "title": "上市公司公告",
@@ -44940,6 +45160,39 @@
         ],
         "target": "/szse/rule/repeal/rules"
       }
+    ],
+    ".": [
+      {
+        "title": "问询函件",
+        "docs": "https://docs.rsshub.app/routes/finance",
+        "source": [
+          "/disclosure/supervision/inquire/index.html",
+          "/"
+        ],
+        "target": "/szse/inquire"
+      },
+      {
+        "title": "上市公告 - 可转换债券",
+        "docs": "https://docs.rsshub.app/routes/finance",
+        "source": [
+          "/disclosure/notice/company/index.html",
+          "/"
+        ],
+        "target": "/szse/notice"
+      }
+    ],
+    "listing": [
+      {
+        "title": "创业板项目动态",
+        "docs": "https://docs.rsshub.app/routes/finance",
+        "source": [
+          "/projectdynamic/1/index.html",
+          "/projectdynamic/2/index.html",
+          "/projectdynamic/3/index.html",
+          "/"
+        ],
+        "target": "/szse/projectdynamic/:type?/:stage?/:status?"
+      }
     ]
   },
   "taiwanmobile.com": {
@@ -44998,17 +45251,6 @@
   },
   "taptap.cn": {
     "_name": "TapTap",
-    ".": [
-      {
-        "title": "游戏论坛",
-        "docs": "https://docs.rsshub.app/routes/game",
-        "source": [
-          "/app/:id/topic",
-          "/app/:id"
-        ],
-        "target": "/taptap/topic/:id"
-      }
-    ],
     "www": [
       {
         "title": "游戏更新",
@@ -45026,6 +45268,17 @@
           "/app/:id"
         ],
         "target": "/taptap/review/:id"
+      }
+    ],
+    ".": [
+      {
+        "title": "游戏论坛",
+        "docs": "https://docs.rsshub.app/routes/game",
+        "source": [
+          "/app/:id/topic",
+          "/app/:id"
+        ],
+        "target": "/taptap/topic/:id"
       }
     ]
   },
@@ -45452,19 +45705,6 @@
       }
     ]
   },
-  "factpaper.cn": {
-    "_name": "澎湃新闻",
-    ".": [
-      {
-        "title": "明查",
-        "docs": "https://docs.rsshub.app/routes/new-media",
-        "source": [
-          "/"
-        ],
-        "target": "/thepaper/factpaper/:status"
-      }
-    ]
-  },
   "thepaper.cn": {
     "_name": "澎湃新闻",
     ".": [
@@ -45491,6 +45731,19 @@
           "/"
         ],
         "target": "/thepaper/sidebar"
+      }
+    ]
+  },
+  "factpaper.cn": {
+    "_name": "澎湃新闻",
+    ".": [
+      {
+        "title": "明查",
+        "docs": "https://docs.rsshub.app/routes/new-media",
+        "source": [
+          "/"
+        ],
+        "target": "/thepaper/factpaper/:status"
       }
     ]
   },
@@ -45732,33 +45985,6 @@
       }
     ]
   },
-  "whwater.com": {
-    "_name": "停水通知",
-    ".": [
-      {
-        "title": "Unknown",
-        "docs": "https://docs.rsshub.app/routes/forecast",
-        "source": [
-          "/IWater.shtml",
-          "/"
-        ],
-        "target": "/tingshuitz/wuhan"
-      }
-    ]
-  },
-  "sz-water.com.cn": {
-    "_name": "停水通知",
-    ".": [
-      {
-        "title": "深圳市",
-        "docs": "https://docs.rsshub.app/routes/forecast",
-        "source": [
-          "/*"
-        ],
-        "target": "/tingshuitz/shenzhen"
-      }
-    ]
-  },
   "dl.gov.cn": {
     "_name": "停水通知",
     "swj": [
@@ -45798,6 +46024,33 @@
           "/"
         ],
         "target": "/tingshuitz/nanjing"
+      }
+    ]
+  },
+  "sz-water.com.cn": {
+    "_name": "停水通知",
+    ".": [
+      {
+        "title": "深圳市",
+        "docs": "https://docs.rsshub.app/routes/forecast",
+        "source": [
+          "/*"
+        ],
+        "target": "/tingshuitz/shenzhen"
+      }
+    ]
+  },
+  "whwater.com": {
+    "_name": "停水通知",
+    ".": [
+      {
+        "title": "Unknown",
+        "docs": "https://docs.rsshub.app/routes/forecast",
+        "source": [
+          "/IWater.shtml",
+          "/"
+        ],
+        "target": "/tingshuitz/wuhan"
       }
     ]
   },
@@ -46709,6 +46962,16 @@
   },
   "uestc.edu.cn": {
     "_name": "电子科技大学",
+    "auto": [
+      {
+        "title": "自动化工程学院",
+        "docs": "https://docs.rsshub.app/routes/university",
+        "source": [
+          "/"
+        ],
+        "target": "/uestc/auto"
+      }
+    ],
     "bbs": [
       {
         "title": "清水河畔",
@@ -46717,6 +46980,16 @@
           "/*"
         ],
         "target": "/uestc/bbs/newthread"
+      }
+    ],
+    "cqe": [
+      {
+        "title": "文化素质教育中心",
+        "docs": "https://docs.rsshub.app/routes/university",
+        "source": [
+          "/"
+        ],
+        "target": "/uestc/cqe"
       }
     ],
     "gr": [
@@ -46747,26 +47020,6 @@
           "/"
         ],
         "target": "/uestc/news"
-      }
-    ],
-    "auto": [
-      {
-        "title": "自动化工程学院",
-        "docs": "https://docs.rsshub.app/routes/university",
-        "source": [
-          "/"
-        ],
-        "target": "/uestc/auto"
-      }
-    ],
-    "cqe": [
-      {
-        "title": "文化素质教育中心",
-        "docs": "https://docs.rsshub.app/routes/university",
-        "source": [
-          "/"
-        ],
-        "target": "/uestc/cqe"
       }
     ],
     "scse": [
@@ -46991,16 +47244,6 @@
   },
   "ustc.edu.cn": {
     "_name": "中国科学技术大学",
-    "job": [
-      {
-        "title": "就业信息网",
-        "docs": "https://docs.rsshub.app/routes/university",
-        "source": [
-          "/"
-        ],
-        "target": "/ustc/job"
-      }
-    ],
     "eeis": [
       {
         "title": "电子工程与信息科学系",
@@ -47029,6 +47272,16 @@
           "/"
         ],
         "target": "/ustc/news"
+      }
+    ],
+    "job": [
+      {
+        "title": "就业信息网",
+        "docs": "https://docs.rsshub.app/routes/university",
+        "source": [
+          "/"
+        ],
+        "target": "/ustc/job"
       }
     ],
     "www.teach": [
@@ -47383,15 +47636,6 @@
     "_name": "歪脑",
     "www": [
       {
-        "title": "歪脑读",
-        "docs": "https://docs.rsshub.app/routes/new-media",
-        "source": [
-          "/",
-          "/wainao-reads"
-        ],
-        "target": "/wainao/wainao-reads"
-      },
-      {
         "title": "主题",
         "docs": "https://docs.rsshub.app/routes/new-media",
         "source": [
@@ -47470,6 +47714,15 @@
           "/topics/fun"
         ],
         "target": "/wainao/topics/fun"
+      },
+      {
+        "title": "歪脑读",
+        "docs": "https://docs.rsshub.app/routes/new-media",
+        "source": [
+          "/",
+          "/wainao-reads"
+        ],
+        "target": "/wainao/wainao-reads"
       }
     ]
   },
@@ -47528,15 +47781,6 @@
         "target": "/wallstreetcn/hot/:period?"
       },
       {
-        "title": "资讯",
-        "docs": "https://docs.rsshub.app/routes/finance",
-        "source": [
-          "/news/:category",
-          "/"
-        ],
-        "target": "/wallstreetcn/news/:category?"
-      },
-      {
         "title": "实时快讯",
         "docs": "https://docs.rsshub.app/routes/finance",
         "source": [
@@ -47544,6 +47788,15 @@
           "/"
         ],
         "target": "/wallstreetcn/live/:category?"
+      },
+      {
+        "title": "资讯",
+        "docs": "https://docs.rsshub.app/routes/finance",
+        "source": [
+          "/news/:category",
+          "/"
+        ],
+        "target": "/wallstreetcn/news/:category?"
       }
     ]
   },
@@ -47988,7 +48241,7 @@
     "mp": [
       {
         "title": "Unknown",
-        "docs": "https://docs.rsshub.app/routes/new-media",
+        "docs": "https://docs.rsshub.app/routes/programming",
         "source": [
           "/",
           "/article/category/:id"
@@ -48158,20 +48411,20 @@
     "_name": "World Health Organization | WHO",
     ".": [
       {
-        "title": "News",
-        "docs": "https://docs.rsshub.app/routes/government",
-        "source": [
-          "/news"
-        ],
-        "target": "/who/news"
-      },
-      {
         "title": "Newsroom",
         "docs": "https://docs.rsshub.app/routes/government",
         "source": [
           "/news-room/:type"
         ],
         "target": "/who/news-room/:type"
+      },
+      {
+        "title": "News",
+        "docs": "https://docs.rsshub.app/routes/government",
+        "source": [
+          "/news"
+        ],
+        "target": "/who/news"
       },
       {
         "title": "Speeches",
@@ -48390,20 +48643,20 @@
     "_name": "人人都是产品经理",
     ".": [
       {
-        "title": "用户文章",
-        "docs": "https://docs.rsshub.app/routes/new-media",
-        "source": [
-          "/u/:id"
-        ],
-        "target": "/woshipm/user_article/:id"
-      },
-      {
         "title": "热门文章",
         "docs": "https://docs.rsshub.app/routes/new-media",
         "source": [
           "/"
         ],
         "target": "/woshipm/popular"
+      },
+      {
+        "title": "用户文章",
+        "docs": "https://docs.rsshub.app/routes/new-media",
+        "source": [
+          "/u/:id"
+        ],
+        "target": "/woshipm/user_article/:id"
       }
     ],
     "wen": [
@@ -48454,6 +48707,19 @@
           "/news/index"
         ],
         "target": "/x-mol/news"
+      }
+    ]
+  },
+  "x410.dev": {
+    "_name": "x410",
+    ".": [
+      {
+        "title": "News",
+        "docs": "https://docs.rsshub.app/routes/new-media",
+        "source": [
+          "/"
+        ],
+        "target": "/x410/news"
       }
     ]
   },
@@ -48718,20 +48984,28 @@
     "_name": "雪球",
     ".": [
       {
-        "title": "用户自选动态",
-        "docs": "https://docs.rsshub.app/routes/finance",
-        "source": [
-          "/u/:id"
-        ],
-        "target": "/xueqiu/user_stock/:id"
-      },
-      {
         "title": "用户专栏",
         "docs": "https://docs.rsshub.app/routes/finance",
         "source": [
           "/:id/column"
         ],
         "target": "/xueqiu/column/:id"
+      },
+      {
+        "title": "用户收藏动态",
+        "docs": "https://docs.rsshub.app/routes/finance",
+        "source": [
+          "/u/:id"
+        ],
+        "target": "/xueqiu/favorite/:id"
+      },
+      {
+        "title": "热帖",
+        "docs": "https://docs.rsshub.app/routes/finance",
+        "source": [
+          "/"
+        ],
+        "target": "/xueqiu/hots"
       },
       {
         "title": "组合最新调仓信息",
@@ -48751,22 +49025,6 @@
         "target": "/xueqiu/stock_comments/:id"
       },
       {
-        "title": "用户收藏动态",
-        "docs": "https://docs.rsshub.app/routes/finance",
-        "source": [
-          "/u/:id"
-        ],
-        "target": "/xueqiu/favorite/:id"
-      },
-      {
-        "title": "热帖",
-        "docs": "https://docs.rsshub.app/routes/finance",
-        "source": [
-          "/"
-        ],
-        "target": "/xueqiu/hots"
-      },
-      {
         "title": "股票信息",
         "docs": "https://docs.rsshub.app/routes/finance",
         "source": [
@@ -48782,6 +49040,14 @@
           "/today"
         ],
         "target": "/xueqiu/today"
+      },
+      {
+        "title": "用户自选动态",
+        "docs": "https://docs.rsshub.app/routes/finance",
+        "source": [
+          "/u/:id"
+        ],
+        "target": "/xueqiu/user_stock/:id"
       },
       {
         "title": "用户动态",
@@ -49027,6 +49293,14 @@
         "target": "/yicai/author/:id"
       },
       {
+        "title": "正在",
+        "docs": "https://docs.rsshub.app/routes/traditional-media",
+        "source": [
+          "/brief"
+        ],
+        "target": "/yicai/brief"
+      },
+      {
         "title": "轮播",
         "docs": "https://docs.rsshub.app/routes/traditional-media",
         "source": [
@@ -49042,23 +49316,6 @@
           "/feed"
         ],
         "target": "/yicai/feed/:id"
-      },
-      {
-        "title": "VIP 频道",
-        "docs": "https://docs.rsshub.app/routes/traditional-media",
-        "source": [
-          "/vip/product/:id",
-          "/"
-        ],
-        "target": "/yicai/vip/:id"
-      },
-      {
-        "title": "正在",
-        "docs": "https://docs.rsshub.app/routes/traditional-media",
-        "source": [
-          "/brief"
-        ],
-        "target": "/yicai/brief"
       },
       {
         "title": "头条",
@@ -49093,6 +49350,15 @@
           "/video"
         ],
         "target": "/yicai/video/:id"
+      },
+      {
+        "title": "VIP 频道",
+        "docs": "https://docs.rsshub.app/routes/traditional-media",
+        "source": [
+          "/vip/product/:id",
+          "/"
+        ],
+        "target": "/yicai/vip/:id"
       }
     ]
   },
@@ -49232,6 +49498,14 @@
     "_name": "YouTube",
     "www": [
       {
+        "title": "Channel with id",
+        "docs": "https://docs.rsshub.app/routes/social-media",
+        "source": [
+          "/channel/:id"
+        ],
+        "target": "/youtube/channel/:id"
+      },
+      {
         "title": "Custom URL",
         "docs": "https://docs.rsshub.app/routes/social-media",
         "source": [
@@ -49247,14 +49521,6 @@
           "/feed/channels"
         ],
         "target": "/youtube/subscriptions"
-      },
-      {
-        "title": "Channel with id",
-        "docs": "https://docs.rsshub.app/routes/social-media",
-        "source": [
-          "/channel/:id"
-        ],
-        "target": "/youtube/channel/:id"
       },
       {
         "title": "Channel with user handle",
@@ -49546,90 +49812,7 @@
   },
   "zhihu.com": {
     "_name": "知乎",
-    "daily": [
-      {
-        "title": "知乎想法 - 24 小时新闻汇总",
-        "docs": "https://docs.rsshub.app/routes/social-media",
-        "source": [
-          "/*"
-        ],
-        "target": "/zhihu/daily"
-      },
-      {
-        "title": "知乎日报",
-        "docs": "https://docs.rsshub.app/routes/social-media",
-        "source": [
-          "/*"
-        ],
-        "target": "/zhihu/daily"
-      },
-      {
-        "title": "知乎日报 - 合集",
-        "docs": "https://docs.rsshub.app/routes/social-media",
-        "source": [
-          "/*"
-        ],
-        "target": "/zhihu/daily"
-      }
-    ],
     "www": [
-      {
-        "title": "知乎想法热榜",
-        "docs": "https://docs.rsshub.app/routes/social-media",
-        "source": [
-          "/zhihu/bookstore/newest"
-        ],
-        "target": "/zhihu/pin/hotlist"
-      },
-      {
-        "title": "用户想法",
-        "docs": "https://docs.rsshub.app/routes/social-media",
-        "source": [
-          "/people/:id/pins"
-        ],
-        "target": "/zhihu/people/pins/:id"
-      },
-      {
-        "title": "xhu - 用户回答",
-        "docs": "https://docs.rsshub.app/routes/social-media",
-        "source": [
-          "/people/:id/answers"
-        ],
-        "target": "/zhihu/people/answers/:id"
-      },
-      {
-        "title": "xhu - 收藏夹",
-        "docs": "https://docs.rsshub.app/routes/social-media",
-        "source": [
-          "/collection/:id"
-        ],
-        "target": "/zhihu/xhu/collection/:id"
-      },
-      {
-        "title": "收藏夹",
-        "docs": "https://docs.rsshub.app/routes/social-media",
-        "source": [
-          "/collection/:id"
-        ],
-        "target": "/zhihu/collection/:id"
-      },
-      {
-        "title": "用户文章",
-        "docs": "https://docs.rsshub.app/routes/social-media",
-        "source": [
-          "/:usertype/:id/posts",
-          "/:usertype/:id"
-        ],
-        "target": "/zhihu/posts/:usertype/:id"
-      },
-      {
-        "title": "知乎书店 - 知乎周刊",
-        "docs": "https://docs.rsshub.app/routes/social-media",
-        "source": [
-          "/pub/weekly"
-        ],
-        "target": "/zhihu/weekly"
-      },
       {
         "title": "用户动态",
         "docs": "https://docs.rsshub.app/routes/social-media",
@@ -49655,6 +49838,39 @@
         "target": "/zhihu/people/answers/:id"
       },
       {
+        "title": "收藏夹",
+        "docs": "https://docs.rsshub.app/routes/social-media",
+        "source": [
+          "/collection/:id"
+        ],
+        "target": "/zhihu/collection/:id"
+      },
+      {
+        "title": "知乎想法热榜",
+        "docs": "https://docs.rsshub.app/routes/social-media",
+        "source": [
+          "/zhihu/bookstore/newest"
+        ],
+        "target": "/zhihu/pin/hotlist"
+      },
+      {
+        "title": "用户想法",
+        "docs": "https://docs.rsshub.app/routes/social-media",
+        "source": [
+          "/people/:id/pins"
+        ],
+        "target": "/zhihu/people/pins/:id"
+      },
+      {
+        "title": "用户文章",
+        "docs": "https://docs.rsshub.app/routes/social-media",
+        "source": [
+          "/:usertype/:id/posts",
+          "/:usertype/:id"
+        ],
+        "target": "/zhihu/posts/:usertype/:id"
+      },
+      {
         "title": "问题",
         "docs": "https://docs.rsshub.app/routes/social-media",
         "source": [
@@ -49671,12 +49887,36 @@
         "target": "/zhihu/topic/:topicId"
       },
       {
+        "title": "知乎书店 - 知乎周刊",
+        "docs": "https://docs.rsshub.app/routes/social-media",
+        "source": [
+          "/pub/weekly"
+        ],
+        "target": "/zhihu/weekly"
+      },
+      {
         "title": "xhu - 用户动态",
         "docs": "https://docs.rsshub.app/routes/social-media",
         "source": [
           "/people/:id"
         ],
         "target": "/zhihu/people/activities/:id"
+      },
+      {
+        "title": "xhu - 用户回答",
+        "docs": "https://docs.rsshub.app/routes/social-media",
+        "source": [
+          "/people/:id/answers"
+        ],
+        "target": "/zhihu/people/answers/:id"
+      },
+      {
+        "title": "xhu - 收藏夹",
+        "docs": "https://docs.rsshub.app/routes/social-media",
+        "source": [
+          "/collection/:id"
+        ],
+        "target": "/zhihu/xhu/collection/:id"
       },
       {
         "title": "xhu - 问题",
@@ -49693,6 +49933,32 @@
           "/topic/:topicId/:type"
         ],
         "target": "/zhihu/xhu/topic/:topicId"
+      }
+    ],
+    "daily": [
+      {
+        "title": "知乎日报 - 合集",
+        "docs": "https://docs.rsshub.app/routes/social-media",
+        "source": [
+          "/*"
+        ],
+        "target": "/zhihu/daily"
+      },
+      {
+        "title": "知乎日报",
+        "docs": "https://docs.rsshub.app/routes/social-media",
+        "source": [
+          "/*"
+        ],
+        "target": "/zhihu/daily"
+      },
+      {
+        "title": "知乎想法 - 24 小时新闻汇总",
+        "docs": "https://docs.rsshub.app/routes/social-media",
+        "source": [
+          "/*"
+        ],
+        "target": "/zhihu/daily"
       }
     ],
     "zhuanlan": [
@@ -50104,272 +50370,6 @@
           "/"
         ],
         "target": "/zzu/news/:type"
-      }
-    ]
-  },
-  "picuki.com": {
-    "_name": "TikTok",
-    "www": [
-      {
-        "title": "User Profile - Picuki",
-        "docs": "https://docs.rsshub.app/routes/social-media",
-        "source": [
-          "/profile/:id"
-        ],
-        "target": "/picuki/profile/:id"
-      },
-      {
-        "title": "User Profile - Picuki",
-        "docs": "https://docs.rsshub.app/routes/social-media",
-        "source": [
-          "/story/:id"
-        ],
-        "target": "/picuki/profile/:id/story"
-      }
-    ]
-  },
-  "sotwe.com": {
-    "_name": "X (Twitter)",
-    "www": [
-      {
-        "title": "User timeline - Sotwe",
-        "docs": "https://docs.rsshub.app/routes/social-media",
-        "source": [
-          "/:id"
-        ],
-        "target": "/sotwe/user/:id"
-      }
-    ]
-  },
-  "daum.net": {
-    "_name": "daum",
-    "potplayer": [
-      {
-        "title": "Potplayer Update History",
-        "docs": "https://docs.rsshub.app/routes/program-update",
-        "source": [
-          "/"
-        ],
-        "target": "/daum(_,url)=>{const urlObj=new URL(url);const lang=urlObj.searchParams.get(\"lang\")??void 0;return`/daum/potplayer${lang?`/${lang}`:\"\"}`}"
-      }
-    ]
-  },
-  "daumcdn.net": {
-    "_name": "daum",
-    "t1": [
-      {
-        "title": "한국어",
-        "docs": "https://docs.rsshub.app/routes/program-update",
-        "source": [
-          "/potplayer/PotPlayer/v4/Update2/Update.html"
-        ],
-        "target": "/daum/potplayer"
-      },
-      {
-        "title": "中文(简体)",
-        "docs": "https://docs.rsshub.app/routes/program-update",
-        "source": [
-          "/potplayer/PotPlayer/v4/Update2/UpdateChs.html"
-        ],
-        "target": "/daum/potplayer/Chs"
-      },
-      {
-        "title": "中文(繁体)",
-        "docs": "https://docs.rsshub.app/routes/program-update",
-        "source": [
-          "/potplayer/PotPlayer/v4/Update2/UpdateCht.html"
-        ],
-        "target": "/daum/potplayer/Cht"
-      },
-      {
-        "title": "English",
-        "docs": "https://docs.rsshub.app/routes/program-update",
-        "source": [
-          "/potplayer/PotPlayer/v4/Update2/UpdateEng.html"
-        ],
-        "target": "/daum/potplayer/Eng"
-      },
-      {
-        "title": "Українська",
-        "docs": "https://docs.rsshub.app/routes/program-update",
-        "source": [
-          "/potplayer/PotPlayer/v4/Update2/UpdateEng.html"
-        ],
-        "target": "/daum/potplayer/Eng"
-      },
-      {
-        "title": "Русский",
-        "docs": "https://docs.rsshub.app/routes/program-update",
-        "source": [
-          "/potplayer/PotPlayer/v4/Update2/UpdateRus.html"
-        ],
-        "target": "/daum/potplayer/Rus"
-      },
-      {
-        "title": "Polski",
-        "docs": "https://docs.rsshub.app/routes/program-update",
-        "source": [
-          "/potplayer/PotPlayer/v4/Update2/UpdatePol.html"
-        ],
-        "target": "/daum/potplayer/Pol"
-      }
-    ]
-  },
-  "199it.com": {
-    "_name": "199it",
-    "www": [
-      {
-        "title": "资讯",
-        "docs": "https://docs.rsshub.app/routes/new-media",
-        "source": [
-          "/:category"
-        ],
-        "target": "/199itparams=>{const category=params.category;return`/199it${category?`/${category}`:\"\"}`}"
-      },
-      {
-        "title": "最新",
-        "docs": "https://docs.rsshub.app/routes/new-media",
-        "source": [
-          "/newly"
-        ],
-        "target": "/199it/newly"
-      },
-      {
-        "title": "报告",
-        "docs": "https://docs.rsshub.app/routes/new-media",
-        "source": [
-          "/archives/category/report"
-        ],
-        "target": "/199it/archives/category/report"
-      },
-      {
-        "title": "新兴产业",
-        "docs": "https://docs.rsshub.app/routes/new-media",
-        "source": [
-          "/archives/category/emerging"
-        ],
-        "target": "/199it/archives/category/emerging"
-      },
-      {
-        "title": "金融科技",
-        "docs": "https://docs.rsshub.app/routes/new-media",
-        "source": [
-          "/archives/category/fintech"
-        ],
-        "target": "/199it/archives/category/fintech"
-      },
-      {
-        "title": "共享经济",
-        "docs": "https://docs.rsshub.app/routes/new-media",
-        "source": [
-          "/archives/category/sharingeconomy"
-        ],
-        "target": "/199it/archives/category/sharingeconomy"
-      },
-      {
-        "title": "移动互联网",
-        "docs": "https://docs.rsshub.app/routes/new-media",
-        "source": [
-          "/archives/category/mobile-internet"
-        ],
-        "target": "/199it/archives/category/mobile-internet"
-      },
-      {
-        "title": "电子商务",
-        "docs": "https://docs.rsshub.app/routes/new-media",
-        "source": [
-          "/archives/category/electronic-commerce"
-        ],
-        "target": "/199it/archives/category/electronic-commerce"
-      },
-      {
-        "title": "社交网络",
-        "docs": "https://docs.rsshub.app/routes/new-media",
-        "source": [
-          "/archives/category/social-network"
-        ],
-        "target": "/199it/archives/category/social-network"
-      },
-      {
-        "title": "网络广告",
-        "docs": "https://docs.rsshub.app/routes/new-media",
-        "source": [
-          "/archives/category/advertising"
-        ],
-        "target": "/199it/archives/category/advertising"
-      },
-      {
-        "title": "投资&amp;经济，互联网金融",
-        "docs": "https://docs.rsshub.app/routes/new-media",
-        "source": [
-          "/archives/category/economic-data"
-        ],
-        "target": "/199it/archives/category/economic-data"
-      },
-      {
-        "title": "服务",
-        "docs": "https://docs.rsshub.app/routes/new-media",
-        "source": [
-          "/archives/category/service"
-        ],
-        "target": "/199it/archives/category/service"
-      },
-      {
-        "title": "网络服务行业",
-        "docs": "https://docs.rsshub.app/routes/new-media",
-        "source": [
-          "/archives/category/dataindustry"
-        ],
-        "target": "/199it/archives/category/dataindustry"
-      },
-      {
-        "title": "用户研究",
-        "docs": "https://docs.rsshub.app/routes/new-media",
-        "source": [
-          "/archives/category/internet-users"
-        ],
-        "target": "/199it/archives/category/internet-users"
-      }
-    ]
-  },
-  "cline.bot": {
-    "_name": "cline",
-    ".": [
-      {
-        "title": "Blog",
-        "docs": "https://docs.rsshub.app/routes/blog",
-        "source": [
-          "/blog/archive",
-          "/blog"
-        ],
-        "target": "/cline/blog"
-      }
-    ]
-  },
-  "cognition.ai": {
-    "_name": "cognition",
-    ".": [
-      {
-        "title": "Blog",
-        "docs": "https://docs.rsshub.app/routes/programming",
-        "source": [
-          "/blog/1",
-          "/blog/:category/1"
-        ],
-        "target": "/cognition/blog/:category?"
-      }
-    ]
-  },
-  "x410.dev": {
-    "_name": "x410",
-    ".": [
-      {
-        "title": "News",
-        "docs": "https://docs.rsshub.app/routes/new-media",
-        "source": [
-          "/"
-        ],
-        "target": "/x410/news"
       }
     ]
   }
